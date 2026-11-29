@@ -14,7 +14,7 @@ import download from '../util/download'
 import Button from '@mui/material/Button'
 import {json2csv} from 'json-2-csv'
 
-export default function ExportButtonGeneric({exportData, clipboardExtra}) {
+export default function ExportButtonGeneric({exportData, clipboardExtra, disabled}) {
     const [anchorEl, setAnchorEl] = useState(null)
     const open = Boolean(anchorEl)
     const handleOpen = useCallback(event => setAnchorEl(event.currentTarget), [])
@@ -90,17 +90,25 @@ export default function ExportButtonGeneric({exportData, clipboardExtra}) {
         enqueueSnackbar(`Export downloaded as ${filename}.csv`)
     }, [csvHeaders, data, filename, handleClose])
 
+    const colors = !disabled
+        ? {
+            color: '#ddd',
+            borderColor: '#aaa'
+        }
+        : {}
+
+
     return (
         <React.Fragment>
             {textButton
                 ? <Tooltip title='Export' arrow disableFocusListener>
-                    <Button variant='outlined' size='small' onClick={handleOpen}
-                            style={{color: '#ddd', borderColor: '#aaa', height: 32}} startIcon={<FileDownloadIcon/>}>
+                    <Button variant='outlined' size='small' onClick={handleOpen} disabled={disabled}
+                            style={{...colors, width: 95, height: 32}} startIcon={<FileDownloadIcon/>}>
                         Export
                     </Button>
                 </Tooltip>
                 : <Tooltip title='Export' arrow disableFocusListener>
-                    <IconButton onClick={handleOpen} style={{height: 32, width: 32}}>
+                    <IconButton onClick={handleOpen} style={{width: 32, height: 32}} disabled={disabled}>
                         <FileDownloadIcon/>
                     </IconButton>
                 </Tooltip>

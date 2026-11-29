@@ -171,7 +171,6 @@ export function RaffleAdminDBProvider({children}) {
         return true
     }, [authLoaded, isLoggedIn, raffleAdmin, dbError])
 
-
     const updateRaffleWinners = useCallback(async (potId, winners, snackbar = true) => {
         if (dbError || !(authLoaded && isLoggedIn && raffleAdmin)) return false
         const ref = doc(db, 'data-cache', 'raffle-winners')
@@ -189,11 +188,8 @@ export function RaffleAdminDBProvider({children}) {
         return true
     }, [authLoaded, isLoggedIn, raffleAdmin, dbError])
 
-
     const deleteRaffleEntry = useCallback(async (entry) => {
-
         // TODO: update winner data to remove this entry if it's a winner
-
         if (dbError || !(authLoaded && isLoggedIn && raffleAdmin)) return false
         if (!entry || !entry.id) throw new Error('deleteRaffleEntry requires an entry with an id')
         const ref = doc(db, 'raffle-entries', entry.id)
@@ -229,6 +225,46 @@ export function RaffleAdminDBProvider({children}) {
         saveSummary().catch(e => console.error('Error saving summary:', e))
     }, [allRaffleEntries, entriesLoaded, saveSummary, winnerData])
 
+    // BONUS WINNERS SUBSCRIPTION
+    const [bonusWinners, setBonusWinners] = useState({})
+    const [bonusWinnersLoaded, setBonusWinnersLoaded] = useState(false)
+
+    useEffect(() => {
+        const docRef = doc(db, 'data-cache', 'raffle-bonus-winners')
+        const unsubscribe = onSnapshot(docRef, docSnap => {
+            const data = docSnap.exists() ? docSnap.data() : {}
+            setBonusWinners(data)
+            setBonusWinnersLoaded(true)
+            setDbLoaded(true)
+        }, error => {
+            console.error('Error listening to DB:', error)
+            setDbError(true)
+            enqueueSnackbar('There was a problem reading raffle data. It will be unavailable until you refresh the page. ', {
+                autoHideDuration: null,
+                action: <Button color='secondary' onClick={() => location.reload()}>Refresh</Button>
+            })
+        })
+        return () => unsubscribe()
+    }, [authLoaded, isLoggedIn, user])
+
+    const updateBonusWinners = useCallback(async (bonusId, winners, snackbar = true) => {
+        if (dbError || !(authLoaded && isLoggedIn && raffleAdmin)) return false
+        const ref = doc(db, 'data-cache', 'raffle-bonus-winners')
+        try {
+            await setDoc(ref, {[bonusId]: winners}, {merge: true})
+            snackbar && enqueueSnackbar('Bonus winners updated.')
+        } catch (error) {
+            console.error('Error listening to DB:', error)
+            setDbError(true)
+            enqueueSnackbar('There was a problem saving the bonus winners. Please try refreshing the page. ', {
+                autoHideDuration: null,
+                action: <Button color='secondary' onClick={() => location.reload()}>Refresh</Button>
+            })
+        }
+        return true
+    }, [authLoaded, isLoggedIn, raffleAdmin, dbError])
+
+
     // value & provider
     const value = useMemo(() => ({
         ...globalContext,
@@ -240,7 +276,10 @@ export function RaffleAdminDBProvider({children}) {
         allRaffleEntries,
         updateRaffleEntry,
         deleteRaffleEntry,
-        updateRaffleWinners
+        updateRaffleWinners,
+        bonusWinners,
+        bonusWinnersLoaded,
+        updateBonusWinners
     }), [
         globalContext,
         subscribedEntries,
@@ -251,7 +290,10 @@ export function RaffleAdminDBProvider({children}) {
         allRaffleEntries,
         updateRaffleEntry,
         deleteRaffleEntry,
-        updateRaffleWinners
+        updateRaffleWinners,
+        bonusWinners,
+        bonusWinnersLoaded,
+        updateBonusWinners
     ])
 
     return (
