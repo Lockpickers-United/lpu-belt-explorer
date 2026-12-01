@@ -20,7 +20,7 @@ export default function RaffleIntroBar() {
         : {maxWidth: 700, marginLeft: 'auto', marginRight: 'auto', padding: 12, fontSize: '1.0rem'}
 
     const openInNewTab = (url) => {
-        const newWindow = window.open(url, '_blank', 'noopener,noreferrer')
+        window.open(url, '_blank', 'noopener,noreferrer')
     }
 
     // TODO: Make a new state for drawing?

@@ -5,7 +5,6 @@ import Link from '@mui/material/Link'
 import RaffleDrawButton from './admin/RaffleDrawButton.jsx'
 import FilterContext from '../context/FilterContext.jsx'
 import EntryStatusDisplay from './EntryStatusDisplay.jsx'
-import dayjs from 'dayjs'
 
 function RaffleTitle({entry, drawing = false}) {
     if (!entry) return null
