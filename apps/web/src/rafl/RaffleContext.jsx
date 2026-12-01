@@ -111,20 +111,25 @@ export function RaffleProvider({children}) {
                     'Winner pays fees': 'US winner pays fees & tariffs '
                 }
                 const isNew = entry.startDate && dayjs(entry.startDate).isAfter(dayjs(raflStartDate))
-                    && dayjs(entry.startDate).isBefore(dayjs().add(3, 'day'))
+                    && dayjs(entry.startDate).add(2, 'day').isAfter(dayjs())
                 const isEndingSoon = entry.endDate
                     && dayjs(entry.endDate).isBefore(dayjs(raflEndDate))
                     && dayjs().isBefore(dayjs(entry.endDate).add(1, 'hour'))
+                    && dayjs().isAfter(dayjs(entry.endDate).subtract(1, 'day'))
+                const isEnded = entry.endDate
+                    && dayjs().isAfter(dayjs(entry.endDate))
 
                 const categories = entry.category ? [...entry.category] : []
                 if (isNew) categories.push('New')
                 if (isEndingSoon) categories.push('Ending Soon')
+                if (isEnded && potWinners.length > 0) categories.push('Ended')
 
                 return {
                     ...entry,
                     category: categories,
                     isNew,
                     isEndingSoon,
+                    isEnded,
                     totalTickets: summary.pots?.[entry.id]?.totalTickets || 0,
                     uniqueDonorCount: summary.pots?.[entry.id]?.uniqueDonorCount || 0,
                     fuzzy: removeAccents([

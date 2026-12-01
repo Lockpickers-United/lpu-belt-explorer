@@ -47,7 +47,8 @@ function RaffleEntries({drawing = false}) {
                     sequence={['Locks', 'Gift certificates', 'Picks']}
                     styles={{
                         'New': {color: '#42b232', border: '1px solid #42b232'},
-                        'Ending Soon': {color: '#f54040', border: '1px solid #f54040'}
+                        'Ending Soon': {color: '#f54040', border: '1px solid #f54040'},
+                        'Ended': {color: '#9b4747', border: '1px solid #9b4747'},
                     }}
                 />
             </Collapse>

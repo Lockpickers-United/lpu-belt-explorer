@@ -78,7 +78,7 @@ function RaffleEntry({entry, expanded, onExpand, drawing}) {
     const descriptionMargin = !isMobile ? '12px 0px 0px 8px' : '12px 0px 0px 0px'
     const descriptionFontSize = isMobile ? '1rem' : '1.1rem'
     const contentsFontSize = isMobile ? '0.95rem' : '1.0rem'
-    const infoOpacity = entry.winners?.length > 0 && !expanded ? 0.5 : 1
+    const infoOpacity = (entry.winners?.length > 0 || (entry.isEnded && !drawing)) && !expanded ? 0.5 : 1
 
     const usShipColor = {Yes: '#50af53', No: '#ec5345', Split: '#e39a29', 'Winner pays fees': '#e39a29'}
     const usShipText = {

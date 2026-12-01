@@ -37,6 +37,10 @@ export default function ExposedFilterSelect({field, sequence = [], styles}) {
     if (index > -1) {
         updatedFieldValues.push(updatedFieldValues.splice(index, 1)[0])
     }
+    const endIndex = updatedFieldValues.indexOf('Ended')
+    if (endIndex > -1) {
+        updatedFieldValues.push(updatedFieldValues.splice(endIndex, 1)[0])
+    }
 
     if (updatedFieldValues.length) return (
         <div style={{

@@ -4,7 +4,7 @@ import RaffleContext from './RaffleContext.jsx'
 import Link from '@mui/material/Link'
 import RaffleDrawButton from './admin/RaffleDrawButton.jsx'
 import FilterContext from '../context/FilterContext.jsx'
-import EndingSoon from './EndingSoon.jsx'
+import EntryStatusDisplay from './EntryStatusDisplay.jsx'
 import dayjs from 'dayjs'
 
 function RaffleTitle({entry, drawing = false}) {
@@ -103,12 +103,14 @@ function RaffleTitle({entry, drawing = false}) {
                     }}>
                         {entryName}
                     </div>
-                    {entry.winners?.length === 0 && winnersText &&
+                    {entry.winners?.length === 0 &&
                         <div style={{display: 'flex', width: '100%', justifyContent: 'flex-end', marginRight: 8}}>
-                            <div style={{
-                                whiteSpace: 'nowrap', fontSize: titleSize,
-                                lineHeight: titleLineHeight, color: '#ccc'
-                            }}>&nbsp;{winnersText}</div>
+                            {winnersText &&
+                                <div style={{
+                                    whiteSpace: 'nowrap', fontSize: titleSize,
+                                    lineHeight: titleLineHeight, color: '#ccc'
+                                }}>&nbsp;{winnersText}</div>
+                            }
                             {drawing &&
                                 <div style={{display: 'flex', justifyContent: 'right', width: buttonDivWidth}}>
                                     <RaffleDrawButton entry={entry} drawing={drawing}/>
@@ -116,16 +118,8 @@ function RaffleTitle({entry, drawing = false}) {
                             }
                         </div>
                     }
-                    {entry.isNew && !entry.isEndingSoon &&
-                        <div style={{
-                            fontSize: '0.85rem', fontWeight: 700, marginLeft: 8, padding: '1px 4px',
-                            color: '#42b232', border: '#42b232 1px solid'
-                        }}>
-                            NEW
-                        </div>
-                    }
-                    {(entry.isEndingSoon || dayjs(entry.endDate).isBefore(dayjs())) &&
-                        <EndingSoon entry={entry}/>
+                    {!drawing && entry.winners?.length === 0 &&
+                        <EntryStatusDisplay entry={entry}/>
                     }
                 </div>
 
