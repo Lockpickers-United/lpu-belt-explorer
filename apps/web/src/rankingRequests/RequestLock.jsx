@@ -20,6 +20,7 @@ import DataContext from '../context/DataContext.jsx'
 import {nodeServerUrl} from '../data/dataUrls'
 import {postData} from '../formUtils/postData.jsx'
 import SubNav from '../nav/SubNav.jsx'
+import TabsToolbar from '../misc/TabsToolbar.jsx'
 
 /**
  * @prop newBrand
@@ -89,8 +90,8 @@ function RequestLock({profile}) {
 
     const allMakes = useMemo(() => {
         return lockData.allMakes?.sort((a, b) => {
-                return a.localeCompare(b)
-            })
+            return a.localeCompare(b)
+        })
     }, [lockData])
 
     const uploadable = ((form['make'] || form.newBrand)
@@ -131,7 +132,7 @@ function RequestLock({profile}) {
         const url = `${nodeServerUrl}/request-lock`
 
         try {
-            const results =  await postData({user, url, formData, snackBars: true, timeoutDuration: 45000})
+            const results = await postData({user, url, formData, snackBars: true, timeoutDuration: 45000})
             //enqueueSnackbar('Upload successful', {variant: 'success'})
             setResponse(results)
         } catch (error) {
@@ -157,7 +158,7 @@ function RequestLock({profile}) {
         setTimeout(() => {
             window.scrollTo({
                 left: 0,
-                top:0,
+                top: 0,
                 behavior: 'smooth'
             })
         }, 100)
@@ -171,14 +172,12 @@ function RequestLock({profile}) {
         setUploadError(undefined)
     }, [])
 
-    const options = useMemo(() => {
-        return [
-            {label: 'Request a Lock', page: '/rankingrequests/submit'},
-            {label: 'View Requests', page: '/rankingrequests/view'}
-        ]
-    }, [])
-    const navigate = useNavigate()
+    const tabs = useMemo(() => [
+        {label: 'Request a Lock', mobileLabel: 'Request Lock', value: '/rankingrequests/submit'},
+        {label: 'View Requests', mobileLabel: 'View Requests', value: '/rankingrequests/view'}
+    ], [])
 
+    const navigate = useNavigate()
     const brandBoxOpacity = form.altBrand > 0 ? 0.5 : 1
     const {isMobile, flexStyle} = useWindowSize()
     const fullWidth = !isMobile ? 660 : 300
@@ -187,7 +186,7 @@ function RequestLock({profile}) {
     return (
 
         <React.Fragment>
-            <SubNav options={options} defaultValue={options[0].label}/>
+            <TabsToolbar tabs={tabs}/>
 
             <div style={{
                 maxWidth: 720, padding: 0,

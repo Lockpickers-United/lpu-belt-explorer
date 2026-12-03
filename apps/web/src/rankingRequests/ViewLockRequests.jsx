@@ -5,9 +5,9 @@ import FilterContext from '../context/FilterContext.jsx'
 import SearchFilterBar from '../filters/SearchFilterBar.jsx'
 import {lockRequestSortFields} from '../data/sortFields'
 import Link from '@mui/material/Link'
-import SubNav from '../nav/SubNav.jsx'
 import ExportRequestsButton from './ExportRequestsButton.jsx'
 import AdvancedFilters from '../filters/AdvancedFilters.jsx'
+import TabsToolbar from '../misc/TabsToolbar.jsx'
 
 export default function ViewLockRequests({requestMod}) {
 
@@ -15,16 +15,14 @@ export default function ViewLockRequests({requestMod}) {
     const {filters} = useContext(FilterContext)
     const [entryExpanded, setEntryExpanded] = useState(filters.id)
 
-    const options = useMemo(() => {
-        return [
-            {label: 'Request a Lock', page: '/rankingrequests/submit'},
-            {label: 'View Requests', page: '/rankingrequests/view'}
-        ]
-    }, [])
+    const tabs = useMemo(() => [
+        {label: 'Request a Lock', mobileLabel: 'Request Lock', value: '/rankingrequests/submit'},
+        {label: 'View Requests', mobileLabel: 'View Requests', value: '/rankingrequests/view'}
+    ], [])
 
     return (
         <React.Fragment>
-            <SubNav options={options} defaultValue={options[1].label}/>
+            <TabsToolbar tabs={tabs}/>
 
             <div style={{
                 maxWidth: 720, padding: 0,
