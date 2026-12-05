@@ -59,3 +59,4 @@ src/data/linkCache.json
 
 !scripts/security-scan.test.js
 !scripts/security-scan.js
+/shared/

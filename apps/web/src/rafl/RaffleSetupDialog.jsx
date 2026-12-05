@@ -2,7 +2,7 @@ import Dialog from '@mui/material/Dialog'
 import AdminToolButtons from './AdminToolButtons.jsx'
 import React, {useContext} from 'react'
 import RaffleContext from './RaffleContext.jsx'
-import RAFL2026 from '../resources/hello-my-name-is-RAFL-2026s.png'
+import RAFL2027 from '../resources/rafl-2027.jpg'
 import Box from '@mui/material/Box'
 import {useLocation} from 'react-router-dom'
 
@@ -27,7 +27,7 @@ export default function RaffleSetupDialog() {
                     }
                 }}>
             <div style={{textAlign: 'center', padding: 20, maxWidth: 400}}>
-                <Box component='img' alt='Lock Pickers United' src={RAFL2026} style={{
+                <Box component='img' alt='Lock Pickers United' src={RAFL2027} style={{
                     marginLeft: 'auto', marginRight: 'auto', display: 'block',
                     width: '100%', margin: '30px 0px 30px'
                 }}/>

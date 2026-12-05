@@ -142,7 +142,7 @@ export default function RafflePotSubmit({profile, user}) {
                     <div style={{marginTop: 0}}>
                         <Checkbox onChange={handleAltLockToggle} color='info' size='small' id='notInList'
                                   checked={altLock}/> Submit
-                        photos for a pot not on the site.
+                        info for a pot not on the site.
                     </div>
                     <Collapse in={altLock} style={{}}>
                         <span style={{fontSize: '0.9rem'}}>Pot Name</span><br/>
