@@ -26,7 +26,7 @@ export function RaffleProvider({children}) {
     const raffleAdmin = ['raflAdmin', 'admin'].some(claim => userClaims.includes(claim))
     const [raffleAdminRole, setRaffleAdminRole] = useState(false)
 
-    const [year, setYear] = useState(2027)
+    const [raflYear, setRaflYear] = useState('2027')
 
     const profileLoaded = Object.keys(lockCollection).length > 0
 
@@ -100,7 +100,6 @@ export function RaffleProvider({children}) {
         const drawingBegun = potEntries.reduce((acc, pot) => acc || !!winnerData?.[pot.id], false)
 
         return potEntries
-            .filter(entry => entry.year === year)
             .map(entry => {
                 const potWinners = winnerData?.[entry.id] || []
                 const winnerUsernames = potWinners.map(w => w?.username).filter(u => !!u)
@@ -159,6 +158,8 @@ export function RaffleProvider({children}) {
             })
     }, [preview, allDataLoaded, raflPreviewPots, winnerData, raflStartDate, raflEndDate, summary.pots, excessWinners, lockCollection])
 
+    const activePots = useMemo(() => allPots.filter(pot => pot.year === 2027), [allPots])
+
     // Precompute helper structures for winners: counts and a Set for fast checks
     const winnerCounts = useMemo(() => ({...(summary.winnerCounts || {})}), [summary.winnerCounts])
     const multipleWinners = useMemo(() => ([...(summary.multipleWinners || [])]), [summary.multipleWinners])
@@ -196,6 +197,7 @@ export function RaffleProvider({children}) {
     const value = useMemo(() => ({
         allDataLoaded,
         allPots,
+        activePots,
         allCharities,
         summary,
         excessWinners,
@@ -212,10 +214,11 @@ export function RaffleProvider({children}) {
         raflState,
         raflPreviewVersion,
         preview, setPreview, refresh,
-        year, setYear
+        raflYear, setRaflYear
     }), [
         allDataLoaded,
         allPots,
+        activePots,
         allCharities,
         summary,
         excessWinners,
@@ -232,7 +235,7 @@ export function RaffleProvider({children}) {
         raflState,
         raflPreviewVersion,
         preview, setPreview, refresh,
-        year, setYear
+        raflYear, setRaflYear
     ])
 
     return (

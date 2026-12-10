@@ -5,14 +5,14 @@ import React from 'react'
 import useWindowSize from '../util/useWindowSize'
 import {Link, useLocation} from 'react-router-dom'
 
-export default function TabsToolbar({tabs, height = 42}) {
+export default function TabsToolbar({tabs, height = 42, style}) {
 
     const location = useLocation()
 
     const {isMobile} = useWindowSize()
     const padding = !isMobile ? '8px 16px' : '8px 12px'
     return (
-        <AppBar position='relative' style={{boxShadow: 'none'}}>
+        <AppBar position='relative' style={{boxShadow: 'none', ...style}}>
             <Tabs
                 value={location.pathname}
                 indicatorColor='secondary'

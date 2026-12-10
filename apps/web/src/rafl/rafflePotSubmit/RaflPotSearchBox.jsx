@@ -7,9 +7,9 @@ import TextField from '@mui/material/TextField'
 import useWindowSize from '../../util/useWindowSize'
 
 function RaflPotSearchBox({handleChangeLock, allEntries=[], disabled, reset = false}) {
-    const style = {maxWidth: 700}
     const {isMobile} = useWindowSize()
-    const inputEl = useRef()
+    const style = {maxWidth: 700}
+    const inputEl = useRef(null)
 
     const lockDetails = useMemo(() => {
         let lockNames = {}

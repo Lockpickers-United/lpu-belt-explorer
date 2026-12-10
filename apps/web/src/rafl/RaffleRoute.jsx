@@ -1,4 +1,4 @@
-import React, {useContext} from 'react'
+import React, {useCallback, useContext, useEffect, useMemo, useState} from 'react'
 import Tracker from '../app/Tracker'
 import {raffleFilterFields, raffleFilterFieldsWinners} from '../data/filterFields'
 import {FilterProvider} from '../context/FilterContext'
@@ -12,13 +12,28 @@ import RaffleHeader from './RaffleHeader.jsx'
 import RaffleContext from './RaffleContext.jsx'
 import AdminToolButtons from './AdminToolButtons.jsx'
 import DBContext from '../app/DBContext.jsx'
+import {useParams, useNavigate} from 'react-router-dom'
+import Link from '@mui/material/Link'
 
 function RaffleRoute() {
-    usePageTitle('RAFL Prizes')
 
-    const {allPots, allCharities, raflState} = useContext(RaffleContext)
+    const {allPots, allCharities, raflState, raflYear, setRaflYear, raffleAdminRole} = useContext(RaffleContext)
     if (!allPots || !allCharities) return null
     const {winnerData} = useContext(DBContext)
+
+    usePageTitle(raflYear === '2027' ? 'RAFL Prizes' : `RAFL Prizes - ${raflYear}`)
+
+    const navigate = useNavigate()
+    const {year} = useParams()
+    const [init, setInit] = useState(false)
+    useEffect(() => {
+        if (!init && year && ['2026','2027'].includes(year) && raflYear !== year) {
+            setRaflYear(year)
+            setInit(true)
+        }
+    }, [year, setRaflYear, raflYear, init])
+
+    const allEntries = useMemo(() => allPots.filter(entry => entry.year === parseInt(raflYear)), [allPots, raflYear])
 
     const currentFilterFields = Object.keys(winnerData).length > 0
         ? raffleFilterFieldsWinners
@@ -49,11 +64,25 @@ function RaffleRoute() {
             ? 'RAFL 2027!'
             : 'Announcing RAFL 2027!'
 
+    const changeYear = useCallback((year) => {
+        if (year && ['2026','2027'].includes(year) && raflYear !== year) {
+            setRaflYear(year)
+            navigate(`/rafl/year/${year}`)
+        }
+    }, [navigate, raflYear, setRaflYear])
+
     return (
         <FilterProvider filterFields={currentFilterFields}>
-            <RaffleDataProvider allEntries={allPots} filterFields={currentFilterFields}>
+            <RaffleDataProvider allEntries={allEntries} filterFields={currentFilterFields}>
                 <div style={style}>
                     <Nav title={navTitle} extras={extras} extrasTwo={extrasTwo}/>
+                    {(raffleAdminRole || year) &&
+                        <div style={{fontSize: '0.85rem', fontWeight: 400, display: 'flex', justifyContent: 'right', marginTop: 4}}>
+                            <Link onClick={() => changeYear('2026')} style={{fontWeight: raflYear === '2026' ? 700 : 400}}>2026</Link>
+                            &nbsp;•&nbsp;
+                            <Link onClick={() => changeYear('2027')} style={{fontWeight: raflYear === '2027' ? 700 : 400}}>2027</Link>
+                        </div>
+                    }
                     <RaffleHeader page={'pots'}/>
 
                     <RaffleEntries/>

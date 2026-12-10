@@ -1,4 +1,4 @@
-import React, {useCallback, useContext, useState} from 'react'
+import React, {useCallback, useContext, useMemo, useState} from 'react'
 import Button from '@mui/material/Button'
 import TextField from '@mui/material/TextField'
 import Dialog from '@mui/material/Dialog'
@@ -11,8 +11,7 @@ import Checkbox from '@mui/material/Checkbox'
 import {Collapse} from '@mui/material'
 import RaffleContext from '../RaffleContext.jsx'
 import useWindowSize from '../../util/useWindowSize.jsx'
-import Link from '@mui/material/Link'
-import {useNavigate} from 'react-router-dom'
+import TabsToolbar from '../../misc/TabsToolbar.jsx'
 
 /**
  * @prop
@@ -20,8 +19,7 @@ import {useNavigate} from 'react-router-dom'
 
 export default function RafflePotSubmit({profile, user}) {
 
-    const {allPots=[]} = useContext(RaffleContext)
-
+    const {activePots = []} = useContext(RaffleContext)
     const [response, setResponse] = useState(undefined)
     const [uploading, setUploading] = useState(false)
     const [uploadError, setUploadError] = useState(undefined)
@@ -40,9 +38,9 @@ export default function RafflePotSubmit({profile, user}) {
 
     const handleChangeLock = useCallback(details => {
         setLockDetails(details)
-        const pot = allPots.find(e => e.id === details.lockId)
-        handleFormChange({target: {name:'contributedBy', value: pot?.contributedBy.join(', ') || ''}})
-    }, [allPots, handleFormChange])
+        const pot = activePots.find(e => e.id === details.lockId)
+        handleFormChange({target: {name: 'contributedBy', value: pot?.contributedBy.join(', ') || ''}})
+    }, [activePots, handleFormChange])
 
     const handleSubmit = async (event) => {
         event.preventDefault()
@@ -109,25 +107,19 @@ export default function RafflePotSubmit({profile, user}) {
 
     const searchBoxOpacity = altLock ? 0.5 : 1
     const {flexStyle} = useWindowSize()
-    const linkSx = {
-        color: '#bbb', textDecoration: 'underline', cursor: 'pointer', fontWeight:500, '&:hover': {
-            color: '#fff'
-        }
-    }
-    const navigate = useNavigate()
 
+    const tabs = useMemo(() => [
+        {label: 'Pot Info', mobileLabel: 'Pot Info', value: '/rafl/contribute'},
+        {label: 'Upload Photos', mobileLabel: 'Photos', value: '/rafl/photos'},
+        {label: 'Pot Preview', mobileLabel: 'Preview', value: '/rafl/potpreview'}
+    ], [])
 
     return (
         <div style={{
             maxWidth: 800, padding: 0,
             marginLeft: 'auto', marginRight: 'auto', marginTop: 16, marginBottom: 46, paddingLeft: 8
         }}>
-
-            <div style={{fontSize: '1.7rem', fontWeight: 600, marginBottom: 20}}>
-                Pot Info |
-                &nbsp;<Link onClick={()=>navigate('/rafl/photos')} sx={linkSx}>Photos</Link> |
-                &nbsp;<Link onClick={()=>navigate('/rafl/potpreview')} sx={linkSx}>Preview</Link>
-            </div>
+            <TabsToolbar tabs={tabs} style={{marginBottom: 24}}/>
 
             <form action={null} encType='multipart/form-data' method='post'
                   onSubmit={handleSubmit}>
@@ -135,7 +127,7 @@ export default function RafflePotSubmit({profile, user}) {
                 <div style={{display: 'flex', flexDirection: 'column', gap: 16, width: 500}}>
                     <div style={{fontSize: '1.5rem', fontWeight: 500, margin: '0px 0px 0px'}}>Select Pot</div>
                     <div style={{opacity: searchBoxOpacity}}>
-                        <RaflPotSearchBox handleChangeLock={handleChangeLock} allEntries={allPots}
+                        <RaflPotSearchBox handleChangeLock={handleChangeLock} allEntries={activePots}
                                           disabled={altLock} reset={reset}/>
                     </div>
 
@@ -147,13 +139,14 @@ export default function RafflePotSubmit({profile, user}) {
                     <Collapse in={altLock} style={{}}>
                         <span style={{fontSize: '0.9rem'}}>Pot Name</span><br/>
                         <TextField type='text' id='altLockName' name='altLockName' value={altLockName}
-                                   style={{width: 400, marginBottom: 25}} onChange={handleAltLockName} color='info'/>
+                                   style={{width: 400, marginBottom: 25}} onChange={handleAltLockName}
+                                   color='info'/>
                     </Collapse>
 
 
                     <TextField
-                        label="Contributed by"
-                        name="contributedBy"
+                        label='Contributed by'
+                        name='contributedBy'
                         value={form.contributedBy || ''}
                         onChange={handleFormChange}
                         color='info'
@@ -161,8 +154,8 @@ export default function RafflePotSubmit({profile, user}) {
                     />
 
                     <TextField
-                        label="Title"
-                        name="title"
+                        label='Title'
+                        name='title'
                         value={form.title || ''}
                         onChange={handleFormChange}
                         color='info'
@@ -170,8 +163,8 @@ export default function RafflePotSubmit({profile, user}) {
                     />
 
                     <TextField
-                        label="Pot contents"
-                        name="potContents"
+                        label='Pot contents'
+                        name='potContents'
                         value={form.potContents || ''}
                         onChange={handleFormChange}
                         fullWidth
@@ -183,8 +176,8 @@ export default function RafflePotSubmit({profile, user}) {
                     <div style={{display: 'flex', gap: 16, flexWrap: 'wrap'}}>
                         <div style={{minWidth: 220}}>
                             <TextField
-                                label="Number of winners"
-                                name="numberOfWinners"
+                                label='Number of winners'
+                                name='numberOfWinners'
                                 value={form.numberOfWinners || ''}
                                 onChange={handleFormChange}
                                 fullWidth
@@ -194,7 +187,7 @@ export default function RafflePotSubmit({profile, user}) {
                                     select: {native: true}
                                 }}
                             >
-                                <option aria-label="None" value="" />
+                                <option aria-label='None' value=''/>
                                 {Array.from({length: 20}, (_, i) => i + 1).map(n => (
                                     <option key={n} value={n}>{n}</option>
                                 ))}
@@ -202,8 +195,8 @@ export default function RafflePotSubmit({profile, user}) {
                         </div>
 
                         <TextField
-                            label="Country"
-                            name="country"
+                            label='Country'
+                            name='country'
                             value={form.country || ''}
                             onChange={handleFormChange}
                             fullWidth
@@ -215,8 +208,8 @@ export default function RafflePotSubmit({profile, user}) {
                     <div style={{fontSize: '1.5rem', fontWeight: 500, marginTop: 10}}>Shipping Info</div>
 
                     <TextField
-                        label="Shipping type"
-                        name="shippingType"
+                        label='Shipping type'
+                        name='shippingType'
                         value={form.shippingType || ''}
                         onChange={handleFormChange}
                         fullWidth
@@ -226,18 +219,19 @@ export default function RafflePotSubmit({profile, user}) {
                             select: {native: true}
                         }}
                     >
-                        <option aria-label="None" value="" />
-                        <option value="Digital prize">Digital prize</option>
-                        <option value="International shipping included">International shipping included</option>
-                        <option value="Split international shipping">Split international shipping</option>
-                        <option value="Domestic only">Domestic only</option>
-                        <option value="Winner pays international shipping">Winner pays international shipping</option>
+                        <option aria-label='None' value=''/>
+                        <option value='Digital prize'>Digital prize</option>
+                        <option value='International shipping included'>International shipping included</option>
+                        <option value='Split international shipping'>Split international shipping</option>
+                        <option value='Domestic only'>Domestic only</option>
+                        <option value='Winner pays international shipping'>Winner pays international shipping
+                        </option>
                     </TextField>
 
                     {form.shippingType === 'Split international shipping' && (
                         <TextField
-                            label="How much will you contribute to intl shipping?"
-                            name="splitShippingAmount"
+                            label='How much will you contribute to intl shipping?'
+                            name='splitShippingAmount'
                             value={form.splitShippingAmount || ''}
                             onChange={handleFormChange}
                             color='info'
@@ -246,8 +240,8 @@ export default function RafflePotSubmit({profile, user}) {
                     )}
 
                     <TextField
-                        label="Ships to US?"
-                        name="shipsToUS"
+                        label='Ships to US?'
+                        name='shipsToUS'
                         value={form.shipsToUS || ''}
                         onChange={handleFormChange}
                         fullWidth
@@ -257,10 +251,10 @@ export default function RafflePotSubmit({profile, user}) {
                             select: {native: true}
                         }}
                     >
-                        <option aria-label="None" value="" />
-                        <option value="Yes">Yes</option>
-                        <option value="Yes, buyer pays duties & fees">Yes, buyer pays duties & fees</option>
-                        <option value="No">No</option>
+                        <option aria-label='None' value=''/>
+                        <option value='Yes'>Yes</option>
+                        <option value='Yes, buyer pays duties & fees'>Yes, buyer pays duties & fees</option>
+                        <option value='No'>No</option>
                     </TextField>
 
                     <div style={{marginTop: 10}}>
@@ -286,10 +280,10 @@ export default function RafflePotSubmit({profile, user}) {
                     </div>
 
                     <div style={{display: 'flex', justifyContent: 'flex-end', marginTop: 8}}>
-                        <Button disabled={!contentChanged} type="submit" variant="contained" color="success">Submit</Button>
+                        <Button disabled={!contentChanged} type='submit' variant='contained'
+                                color='success'>Submit</Button>
                     </div>
                 </div>
-
 
 
             </form>

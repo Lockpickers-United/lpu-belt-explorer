@@ -4,51 +4,50 @@ import NoEntriesCard from '../../locks/NoEntriesCard.jsx'
 import FilterContext from '../../context/FilterContext.jsx'
 import RaffleEntry from '../RaffleEntry.jsx'
 import RaffleExportButton from '../RaffleExportButton.jsx'
-import Link from '@mui/material/Link'
-import {useNavigate} from 'react-router-dom'
 import RaffleSearchBar from '../RaffleSearchBar.jsx'
 import {raffleSortFields} from '../../data/sortFields'
 import AdvancedFilters from '../../filters/AdvancedFilters.jsx'
+import RaffleContext from '../RaffleContext.jsx'
+import TabsToolbar from '../../misc/TabsToolbar.jsx'
 
 function RafflePotPreviewEntries({drawing = false}) {
     const {filters} = useContext(FilterContext)
     const [expanded, setExpanded] = useState(filters.id)
-    const {visibleEntries = [], expandAll} = useContext(DataContext)
+    const {expandAll} = useContext(DataContext)
+    const {activePots=[]} = useContext(RaffleContext)
 
-    const navigate = useNavigate()
     const defExpanded = useDeferredValue(expanded)
     const handleExpand = useCallback(id => {
         setExpanded(id)
     }, [])
 
     const sortEntries = useMemo(() => {
-        return visibleEntries.sort((a, b) => a.contributedBy[0].localeCompare(b.contributedBy[0]) || a.title.localeCompare(b.title))
-    }, [visibleEntries])
+        return activePots.sort((a, b) => a.contributedBy[0].localeCompare(b.contributedBy[0]) || a.title.localeCompare(b.title))
+    }, [activePots])
 
-    const linkSx = {
-        color: '#bbb', textDecoration: 'underline', cursor: 'pointer', fontWeight: 500, '&:hover': {
-            color: '#fff'
-        }
-    }
+    const tabs = useMemo(() => [
+        {label: 'Pot Info', mobileLabel: 'Pot Info', value: '/rafl/contribute'},
+        {label: 'Upload Photos', mobileLabel: 'Photos', value: '/rafl/photos'},
+        {label: 'Pot Preview', mobileLabel: 'Preview', value: '/rafl/potpreview'}
+    ], [])
 
     return (
 
-        <div style={{paddingBottom: 32}}>
+        <div style={{
+            maxWidth: 800, padding: 0,
+            marginLeft: 'auto', marginRight: 'auto', marginTop: 16, marginBottom: 46, paddingLeft: 8
+        }}>
 
-            <div style={{fontSize: '1.7rem', fontWeight: 600, margin: '20px 0px'}}>
-                Pot <Link onClick={() => navigate('/rafl/contribute')} sx={linkSx}>Info</Link> |
-                &nbsp;<Link onClick={() => navigate('/rafl/photos')} sx={linkSx}>Photos</Link> |
-                &nbsp;Preview
-            </div>
+            <TabsToolbar tabs={tabs} style={{marginBottom: 24}}/>
 
-            <div style={{fontSize: '1.2rem', fontWeight: 400, margin: '20px 0px'}}>
+            <div style={{fontSize: '1.1rem', fontWeight: 400, margin: '20px 0px'}}>
                 <strong>Please note:</strong> newly submitted pots and photos will not appear until they
                 are manually added to the database.
             </div>
 
-            <RaffleSearchBar label='Raffle Pots' sortValues={raffleSortFields} entryCount={visibleEntries.length}/>
+            <RaffleSearchBar label='Raffle Pots' sortValues={raffleSortFields} entryCount={activePots.length}/>
             <AdvancedFilters/>
-            {visibleEntries.length === 0 && <NoEntriesCard label='Rafl Pots'/>}
+            {activePots.length === 0 && <NoEntriesCard label='Rafl Pots'/>}
 
             {sortEntries.map(entry =>
                 <RaffleEntry

@@ -19,7 +19,6 @@ import AuthContext from '../app/AuthContext.jsx'
 import DataContext from '../context/DataContext.jsx'
 import {nodeServerUrl} from '../data/dataUrls'
 import {postData} from '../formUtils/postData.jsx'
-import SubNav from '../nav/SubNav.jsx'
 import TabsToolbar from '../misc/TabsToolbar.jsx'
 
 /**

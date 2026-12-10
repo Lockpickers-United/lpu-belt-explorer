@@ -16,15 +16,14 @@ import Tracker from '../../app/Tracker.jsx'
 import RaffleContext from '../RaffleContext.jsx'
 import {postData, cleanError} from '../../formUtils/postData.jsx'
 import {nodeServerUrl} from '../../data/dataUrls'
-import Link from '@mui/material/Link'
-import {useNavigate} from 'react-router-dom'
+import TabsToolbar from '../../misc/TabsToolbar.jsx'
 
 /**
  * @prop photoCredit
  */
 
 function RafflePhotoSubmit({profile, user}) {
-    const {allPots = []} = useContext(RaffleContext)
+    const {activePots = []} = useContext(RaffleContext)
     const {updateProfileField} = useContext(DBContext)
     const [lockDetails, setLockDetails] = useState({})
     const [lock, setLock] = useState(undefined)
@@ -37,9 +36,8 @@ function RafflePhotoSubmit({profile, user}) {
     const [notes, setNotes] = useState('')
     const [photoCredit, setPhotoCredit] = useState(profile?.photoCredit || profile?.displayName || '')
     const [reset, setReset] = useState(false)
-    const navigate = useNavigate()
 
-    const allEntries = useMemo(() => [...allPots], [allPots])
+    const allEntries = useMemo(() => [...activePots], [activePots])
 
     const dt = dayjs().format('YYYYMMDD-HHMMss')
     const uploadable = (!!lockDetails?.lockFullName && !!lockDetails?.lockId && !!photoCredit && files.length > 0)
@@ -144,11 +142,12 @@ function RafflePhotoSubmit({profile, user}) {
 
     const searchBoxOpacity = altLock ? 0.5 : 1
     const {flexStyle, isMobile} = useWindowSize()
-    const linkSx = {
-        color: '#bbb', textDecoration: 'underline', cursor: 'pointer', fontWeight: 500, '&:hover': {
-            color: '#fff'
-        }
-    }
+
+    const tabs = useMemo(() => [
+        {label: 'Pot Info', mobileLabel: 'Pot Info', value: '/rafl/contribute'},
+        {label: 'Upload Photos', mobileLabel: 'Photos', value: '/rafl/photos'},
+        {label: 'Pot Preview', mobileLabel: 'Preview', value: '/rafl/potpreview'}
+    ], [])
 
     return (
 
@@ -157,11 +156,7 @@ function RafflePhotoSubmit({profile, user}) {
             marginLeft: 'auto', marginRight: 'auto', marginTop: 16, marginBottom: 46, paddingLeft: 8
         }}>
 
-            <div style={{fontSize: '1.7rem', fontWeight: 600, marginBottom: 20}}>
-                Pot <Link onClick={() => navigate('/rafl/contribute')} sx={linkSx}>Info</Link> |
-                &nbsp; Photos |
-                &nbsp;<Link onClick={() => navigate('/rafl/potpreview')} sx={linkSx}>Preview</Link>
-            </div>
+            <TabsToolbar tabs={tabs} style={{marginBottom: 24}}/>
 
             <form action={null} encType='multipart/form-data' method='post'
                   onSubmit={handleFileUpload}>

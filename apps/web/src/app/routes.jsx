@@ -490,6 +490,13 @@ export default [
                 }
             },
             {
+                path: '/rafl/year/:year',
+                lazy: async () => {
+                    const {default: RaffleRoute} = await import('../rafl/RaffleRoute.jsx')
+                    return {element: <RaffleRoute/>}
+                }
+            },
+            {
                 path: '/rafl/charities',
                 lazy: async () => {
                     const {default: RaffleCharitiesRoute} = await import('../rafl/RaffleCharitiesRoute.jsx')
