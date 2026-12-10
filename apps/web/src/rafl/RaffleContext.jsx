@@ -26,6 +26,8 @@ export function RaffleProvider({children}) {
     const raffleAdmin = ['raflAdmin', 'admin'].some(claim => userClaims.includes(claim))
     const [raffleAdminRole, setRaffleAdminRole] = useState(false)
 
+    const [year, setYear] = useState(2027)
+
     const profileLoaded = Object.keys(lockCollection).length > 0
 
     const summary = useMemo(() => {
@@ -98,6 +100,7 @@ export function RaffleProvider({children}) {
         const drawingBegun = potEntries.reduce((acc, pot) => acc || !!winnerData?.[pot.id], false)
 
         return potEntries
+            .filter(entry => entry.year === year)
             .map(entry => {
                 const potWinners = winnerData?.[entry.id] || []
                 const winnerUsernames = potWinners.map(w => w?.username).filter(u => !!u)
@@ -208,7 +211,8 @@ export function RaffleProvider({children}) {
         raffleAdmin, raffleAdminRole, setRaffleAdminRole,
         raflState,
         raflPreviewVersion,
-        preview, setPreview, refresh
+        preview, setPreview, refresh,
+        year, setYear
     }), [
         allDataLoaded,
         allPots,
@@ -227,7 +231,8 @@ export function RaffleProvider({children}) {
         raffleAdmin, raffleAdminRole, setRaffleAdminRole,
         raflState,
         raflPreviewVersion,
-        preview, setPreview, refresh
+        preview, setPreview, refresh,
+        year, setYear
     ])
 
     return (
