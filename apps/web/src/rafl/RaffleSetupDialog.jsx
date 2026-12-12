@@ -15,6 +15,7 @@ export default function RaffleSetupDialog() {
         && location.pathname !== '/rafl/contribute'
         && location.pathname !== '/rafl/photos'
         && location.pathname !== '/rafl/potpreview'
+        && location.pathname !== '/rafl/year/2026'
 
     return (
         <Dialog open={showDialog}
