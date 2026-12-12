@@ -105,7 +105,8 @@ function RaffleEntry({entry, expanded, onExpand, drawing}) {
                                   flexDirection: 'column',
                                   alignItems: 'center',
                                   '& .MuiAccordionSummary-content': {
-                                      marginBottom: 1
+                                      marginBottom: 1,
+                                      width: '100%'
                                   },
                                   boxShadow: '0px 6px 12px -8px rgba(0, 0, 0, 0.8)',
                                   paddingBottom: 2

@@ -76,7 +76,7 @@ function RaffleRoute() {
             <RaffleDataProvider allEntries={allEntries} filterFields={currentFilterFields}>
                 <div style={style}>
                     <Nav title={navTitle} extras={extras} extrasTwo={extrasTwo}/>
-                    {(raffleAdminRole || year) &&
+                    {(raffleAdminRole) &&
                         <div style={{fontSize: '0.85rem', fontWeight: 400, display: 'flex', justifyContent: 'right', marginTop: 4}}>
                             <Link onClick={() => changeYear('2026')} style={{fontWeight: raflYear === '2026' ? 700 : 400}}>2026</Link>
                             &nbsp;•&nbsp;
