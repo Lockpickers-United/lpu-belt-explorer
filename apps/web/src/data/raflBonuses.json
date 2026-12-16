@@ -3,18 +3,27 @@
     "id": "2027-B-01",
     "title": "Locks. Googly Eyes. Calendars!",
     "description": "If we hit a total of [TARGET] in donations by midnight tonight, 10 lucky winners will receive a 2027 calendar featuring googly-eyed locks courtesy of CJ.",
-    "target": 37000,
+    "target": 50000,
     "winnerCount": 10,
-    "startDate": "11/23/2026 0:00:00",
-    "endDate": "11/27/2026"
+    "startDate": "1/31/2027",
+    "endDate": "2/6/2027"
   },
   {
     "id": "2027-B-02",
-    "title": "Donation Match",
-    "description": "If we hit a total of [TARGET] in donations by midnight tonight, MG will match the donation of a winner chosen at random.",
-    "target": 40000,
+    "title": "Titanium tensioner add-on",
+    "description": "thegamingbug will add a set of titanium tensioners to Pot #!",
+    "target": 0,
     "winnerCount": 1,
-    "startDate": "11/24/2026 0:00:00",
-    "endDate": "11/30/2026"
+    "startDate": "",
+    "endDate": ""
+  },
+  {
+    "id": "2027-B-03",
+    "title": "Leather case add-on",
+    "description": "thegamingbug will add a leather case to Pot #!",
+    "target": 0,
+    "winnerCount": 1,
+    "startDate": "",
+    "endDate": ""
   }
 ]
