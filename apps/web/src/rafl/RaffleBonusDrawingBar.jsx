@@ -46,8 +46,6 @@ export default function RaffleBonusDrawingBar() {
 
     const [bonus, setBonus] = useState({})
 
-    console.log('bonus', bonus)
-
     let form
 
     const processChange = useCallback((event) => {

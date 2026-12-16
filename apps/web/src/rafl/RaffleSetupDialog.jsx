@@ -5,13 +5,15 @@ import RaffleContext from './RaffleContext.jsx'
 import RAFL2027 from '../resources/rafl-2027.jpg'
 import Box from '@mui/material/Box'
 import {useLocation} from 'react-router-dom'
+import {useAccess} from '../app/AccessContext.jsx'
 
 export default function RaffleSetupDialog() {
-    const {raffleAdminRole, raflState} = useContext(RaffleContext)
+    const {raflState} = useContext(RaffleContext)
     const location = useLocation()
+    const {accessInfo} = useAccess()
 
     const showDialog = raflState === 'setup'
-        && !raffleAdminRole
+        && !accessInfo?.roles?.raflAdmin
         && location.pathname !== '/rafl/contribute'
         && location.pathname !== '/rafl/photos'
         && location.pathname !== '/rafl/potpreview'

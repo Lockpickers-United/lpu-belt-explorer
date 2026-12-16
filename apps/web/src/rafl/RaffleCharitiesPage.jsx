@@ -7,10 +7,13 @@ import RaffleSearchBar from './RaffleSearchBar.jsx'
 import RaffleContext from './RaffleContext.jsx'
 import RaffleHiddenDialog from './RaffleHiddenDialog.jsx'
 import DataTableSort from '../misc/DataTableSort.jsx'
+import ExportButtonGeneric from '../misc/ExportButtonGeneric.jsx'
+import {useAccess} from '../app/AccessContext.jsx'
 
 function RaffleCharitesPage() {
     const {visibleEntries} = useContext(DataContext)
     const {raflState} = useContext(RaffleContext)
+    const {accessInfo} = useAccess()
 
     const openInNewTab = useCallback((url) => {
         const newWindow = window.open(url, '_blank', 'noopener,noreferrer')
@@ -104,6 +107,18 @@ function RaffleCharitesPage() {
                     : <DataTableSort tableData={tableData} tableWidth={tableWidth} linkFunction={linkFunction} totalsRow={totalsRow}/>
                 }
             </div>
+
+            {accessInfo?.roles?.raflAdmin && (
+                <ExportButtonGeneric
+                    exportData={{
+                        data: rows,
+                        csvHeaders: [{id: 'id'}, {name: 'name'}, {donations: 'donations'}],
+                        textButton: true
+                    }}
+                    disabled={!rows}
+                />
+            )}
+
             <RaffleHiddenDialog/>
         </React.Fragment>
     )

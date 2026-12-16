@@ -80,7 +80,7 @@ export default function ExportButtonGeneric({exportData, clipboardExtra, disable
         const csvData = data.map(datum => {
             return csvHeaders.reduce((acc, header) => {
                 Object.entries(header).forEach(([key, value]) => {
-                    acc[value] = datum[key]?.trim() ?? ''
+                    acc[value] = datum[key] ? String(datum[key]).trim() : ''
                 })
                 return acc
             }, {})

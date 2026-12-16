@@ -9,6 +9,7 @@ const roleLevels = {
     owner: 100,
     admin: 99,
     classificationAdmin: 95,
+    raflAdmin: 95,
     lpuMod: 90,
     blackBelt: 70,
     classificationTeam: 60,
@@ -52,6 +53,7 @@ export function AccessProvider({children}) {
             owner: claims.has('owner'),
             admin: claims.has('admin'),
             classificationAdmin: claims.has('classificationAdmin') || claims.has('admin') || claims.has('owner'),
+            raflAdmin: claims.has('raflAdmin') || claims.has('admin'),
             lpuMod: claims.has('lpuMod') || claims.has('admin'),
             blackBelt: claims.has('blackBelt') || claims.has('admin'),
             classificationTeam: claims.has('blackBelt') || claims.has('classificationTeam') || claims.has('admin') || claims.has('owner'),
@@ -92,6 +94,7 @@ export function AccessProvider({children}) {
             entryActionBar: getHighestRoleLevel(roles) >= 50,
             classificationVote: ['admin', 'classificationAdmin', 'lpuMod', 'classificationTeam', 'owner'].some(role => roles[role]),
             classificationAdmin: ['admin', 'classificationAdmin', 'owner'].some(role => roles[role]),
+            raflAdmin: ['admin', 'raflAdmin', 'owner'].some(role => roles[role]),
             scorecardVideos: ['admin', 'lpuMod'].some(role => roles[role]),
             manageRequests: ['admin', 'classificationAdmin'].some(role => roles[role]),
             qaTools: enabledRoles.qaUser || roles.admin
