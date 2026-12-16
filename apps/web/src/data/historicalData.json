@@ -1932,10 +1932,10 @@
     ],
     "name": "Master Lock #3",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 1547,
+    "views": 1548,
     "lastUpdated": "2025-03-19T01:20:51.353Z",
     "modelNum": "3",
-    "popularityIndex": 1547,
+    "popularityIndex": 1548,
     "scorecardCount": 176
   },
   "dff62f52": {
@@ -2480,10 +2480,10 @@
     ],
     "name": "ABUS 55/30",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 405,
+    "views": 406,
     "lastUpdated": "2025-03-19T15:44:57.277Z",
     "modelNum": "55.3",
-    "popularityIndex": 405,
+    "popularityIndex": 406,
     "scorecardCount": 52
   },
   "693abee0": {
@@ -4582,11 +4582,11 @@
     ],
     "name": "Master Lock 140 Series, 9140 EURD",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 1919,
+    "views": 1921,
     "lastUpdated": "2025-03-19T01:20:51.355Z",
     "modelNum": "140",
     "version": "Ex: 140, 141, 142, etc.",
-    "popularityIndex": 1919,
+    "popularityIndex": 1921,
     "scorecardCount": 258
   },
   "6af6f704": {
@@ -5811,10 +5811,10 @@
     ],
     "name": "ABUS 55/40",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 1105,
+    "views": 1106,
     "lastUpdated": "2025-03-19T01:20:51.356Z",
     "modelNum": "55.4",
-    "popularityIndex": 1105,
+    "popularityIndex": 1106,
     "scorecardCount": 156
   },
   "d7188e81": {
@@ -10883,12 +10883,12 @@
     ],
     "name": "American Lock 1100 / A1100",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 1481,
+    "views": 1482,
     "lastUpdated": "2025-03-19T01:20:51.360Z",
     "relatedIds": [
       "1ae40987"
     ],
-    "popularityIndex": 1481,
+    "popularityIndex": 1482,
     "scorecardCount": 285
   },
   "b16ffe3f": {
@@ -35887,7 +35887,7 @@
     ],
     "name": "BKS Janus",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 46,
+    "views": 47,
     "lastUpdated": "2025-03-19T01:20:51.385Z",
     "media": [
       {
@@ -35929,7 +35929,7 @@
     "relatedIds": [
       "f09ce6b3"
     ],
-    "popularityIndex": 46,
+    "popularityIndex": 47,
     "scorecardCount": 20
   },
   "ab1cdc56": {
@@ -59079,7 +59079,7 @@
     "features": [
       "Under Review ⚑"
     ],
-    "views": 21,
+    "views": 22,
     "media": [
       {
         "title": "By: mgsecure",
@@ -59109,7 +59109,7 @@
         "fullSizeUrl": "https://live.staticflickr.com/65535/53499567982_92fc396cae_o.jpg"
       }
     ],
-    "popularityIndex": 21,
+    "popularityIndex": 22,
     "scorecardCount": 4,
     "lockingMechanisms": [
       "Dimple"
