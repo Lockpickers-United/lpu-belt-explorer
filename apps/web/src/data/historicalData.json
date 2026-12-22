@@ -67022,5 +67022,22 @@
     "currentBeltDate": "2026-12-01T22:33:42.644Z",
     "dateAdded": "2026-12-01T22:33:42.644Z",
     "scorecardCount": 1
+  },
+  "4adefa1e": {
+    "id": "4adefa1e",
+    "belt": "Unranked",
+    "makeModels": [
+      {
+        "make": "Geba",
+        "model": "Standard"
+      }
+    ],
+    "version": "5 pin",
+    "lockingMechanisms": [
+      "Pin-tumbler"
+    ],
+    "name": "Geba Standard",
+    "currentBeltDate": "2026-12-22T19:50:34.088Z",
+    "dateAdded": "2026-12-22T19:50:34.088Z"
   }
 }
