@@ -11,9 +11,9 @@
     "lockingMechanisms": [
       "Various"
     ],
-    "popularityIndex": 1511,
-    "scorecardCount": 110,
-    "views": 1511,
+    "popularityIndex": 1518,
+    "scorecardCount": 111,
+    "views": 1518,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -108,9 +108,9 @@
     "lockingMechanisms": [
       "Various"
     ],
-    "popularityIndex": 483,
+    "popularityIndex": 484,
     "scorecardCount": 34,
-    "views": 483,
+    "views": 484,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -146,9 +146,9 @@
     "lockingMechanisms": [
       "Various"
     ],
-    "popularityIndex": 564,
-    "scorecardCount": 127,
-    "views": 564,
+    "popularityIndex": 567,
+    "scorecardCount": 128,
+    "views": 567,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -332,9 +332,9 @@
       "Unguttable",
       "Flickr Update"
     ],
-    "popularityIndex": 37,
-    "scorecardCount": 6,
-    "views": 37,
+    "popularityIndex": 39,
+    "scorecardCount": 7,
+    "views": 39,
     "dateAdded": "2023-09-02T16:13:00.000Z",
     "media": [
       {
@@ -542,9 +542,9 @@
       "Unguttable"
     ],
     "modelNum": "2",
-    "popularityIndex": 52,
+    "popularityIndex": 53,
     "scorecardCount": 5,
-    "views": 52,
+    "views": 53,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -620,9 +620,9 @@
       "Unguttable"
     ],
     "modelNum": "3",
-    "popularityIndex": 1548,
-    "scorecardCount": 176,
-    "views": 1548,
+    "popularityIndex": 1558,
+    "scorecardCount": 177,
+    "views": 1558,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -827,9 +827,9 @@
       "Unguttable"
     ],
     "modelNum": "5",
-    "popularityIndex": 520,
+    "popularityIndex": 521,
     "scorecardCount": 54,
-    "views": 520,
+    "views": 521,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -990,9 +990,9 @@
       "Unguttable"
     ],
     "modelNum": "7",
-    "popularityIndex": 194,
+    "popularityIndex": 195,
     "scorecardCount": 15,
-    "views": 194,
+    "views": 195,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -1262,9 +1262,9 @@
       "Unguttable"
     ],
     "modelNum": "55.3",
-    "popularityIndex": 406,
-    "scorecardCount": 52,
-    "views": 406,
+    "popularityIndex": 409,
+    "scorecardCount": 53,
+    "views": 409,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -1329,6 +1329,8 @@
     "features": [
       "Latest Changelog"
     ],
+    "popularityIndex": 1,
+    "views": 1,
     "currentBeltDate": "2026-10-29T17:06:32.287Z",
     "dateAdded": "2026-10-24T05:11:57.626Z",
     "lastUpdated": "2026-10-29T17:06:32.733Z"
@@ -1351,9 +1353,9 @@
     ],
     "notes": "Includes 64Ti/20, 64Ti/25, 64Ti/30",
     "modelNum": "64.3",
-    "popularityIndex": 252,
+    "popularityIndex": 254,
     "scorecardCount": 25,
-    "views": 252,
+    "views": 254,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -1400,9 +1402,9 @@
       "Unguttable"
     ],
     "modelNum": "65.35",
-    "popularityIndex": 103,
+    "popularityIndex": 104,
     "scorecardCount": 14,
-    "views": 103,
+    "views": 104,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -1476,9 +1478,9 @@
       "Pin-tumbler"
     ],
     "notes": "Due to unbalanced pin stacks, drivers in max lift chambers will rest below shear. This risks spring damage if the driver is not picked.",
-    "popularityIndex": 14,
+    "popularityIndex": 15,
     "scorecardCount": 2,
-    "views": 14,
+    "views": 15,
     "dateAdded": "2026-03-01T11:02:21.469Z",
     "media": [
       {
@@ -1771,9 +1773,9 @@
     "features": [
       "Unguttable"
     ],
-    "popularityIndex": 149,
+    "popularityIndex": 151,
     "scorecardCount": 19,
-    "views": 149,
+    "views": 151,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -2160,9 +2162,9 @@
     "features": [
       "Unguttable"
     ],
-    "popularityIndex": 308,
+    "popularityIndex": 311,
     "scorecardCount": 40,
-    "views": 308,
+    "views": 311,
     "dateAdded": "2024-08-28T15:54:46.000Z",
     "media": [
       {
@@ -2240,9 +2242,9 @@
     "features": [
       "Unguttable"
     ],
-    "popularityIndex": 637,
+    "popularityIndex": 638,
     "scorecardCount": 94,
-    "views": 637,
+    "views": 638,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -2329,9 +2331,9 @@
     "features": [
       "Unguttable"
     ],
-    "popularityIndex": 361,
+    "popularityIndex": 364,
     "scorecardCount": 61,
-    "views": 361,
+    "views": 364,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -2481,9 +2483,9 @@
       "Unguttable",
       "Flickr Update"
     ],
-    "popularityIndex": 17,
-    "scorecardCount": 4,
-    "views": 17,
+    "popularityIndex": 18,
+    "scorecardCount": 5,
+    "views": 18,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -2683,9 +2685,9 @@
     "features": [
       "Unguttable"
     ],
-    "popularityIndex": 62,
+    "popularityIndex": 65,
     "scorecardCount": 9,
-    "views": 62,
+    "views": 65,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -2744,9 +2746,9 @@
     "features": [
       "Unguttable"
     ],
-    "popularityIndex": 41,
+    "popularityIndex": 42,
     "scorecardCount": 11,
-    "views": 41,
+    "views": 42,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -2880,9 +2882,9 @@
     "features": [
       "Unguttable"
     ],
-    "popularityIndex": 22,
+    "popularityIndex": 23,
     "scorecardCount": 6,
-    "views": 22,
+    "views": 23,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -3002,9 +3004,9 @@
     "lockingMechanisms": [
       "Pin-tumbler"
     ],
-    "popularityIndex": 23,
-    "scorecardCount": 6,
-    "views": 23,
+    "popularityIndex": 24,
+    "scorecardCount": 7,
+    "views": 24,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -4177,9 +4179,9 @@
       "Unguttable"
     ],
     "modelNum": "130",
-    "popularityIndex": 243,
+    "popularityIndex": 244,
     "scorecardCount": 31,
-    "views": 243,
+    "views": 244,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -4231,9 +4233,9 @@
       "Unguttable"
     ],
     "modelNum": "140",
-    "popularityIndex": 1921,
-    "scorecardCount": 258,
-    "views": 1921,
+    "popularityIndex": 1928,
+    "scorecardCount": 260,
+    "views": 1928,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -4370,9 +4372,9 @@
       "Pin-tumbler"
     ],
     "modelNum": "930",
-    "popularityIndex": 174,
+    "popularityIndex": 176,
     "scorecardCount": 17,
-    "views": 174,
+    "views": 176,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -4531,9 +4533,9 @@
     "features": [
       "Unguttable"
     ],
-    "popularityIndex": 473,
+    "popularityIndex": 477,
     "scorecardCount": 59,
-    "views": 473,
+    "views": 477,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -4832,9 +4834,9 @@
     "lockingMechanisms": [
       "Pin-tumbler"
     ],
-    "popularityIndex": 274,
+    "popularityIndex": 275,
     "scorecardCount": 24,
-    "views": 274,
+    "views": 275,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -5330,9 +5332,9 @@
     "lockingMechanisms": [
       "Pin-tumbler"
     ],
-    "popularityIndex": 59,
+    "popularityIndex": 62,
     "scorecardCount": 10,
-    "views": 59,
+    "views": 62,
     "dateAdded": "2023-08-03T13:21:21.000Z",
     "media": [
       {
@@ -5415,9 +5417,9 @@
       "Unguttable"
     ],
     "modelNum": "45.4",
-    "popularityIndex": 119,
+    "popularityIndex": 120,
     "scorecardCount": 8,
-    "views": 119,
+    "views": 120,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -5587,9 +5589,9 @@
       "Unguttable"
     ],
     "modelNum": "55.4",
-    "popularityIndex": 1106,
-    "scorecardCount": 156,
-    "views": 1106,
+    "popularityIndex": 1109,
+    "scorecardCount": 157,
+    "views": 1109,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -5744,9 +5746,9 @@
       "Unguttable"
     ],
     "modelNum": "64",
-    "popularityIndex": 558,
+    "popularityIndex": 560,
     "scorecardCount": 46,
-    "views": 558,
+    "views": 560,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -5906,9 +5908,9 @@
       "Unguttable"
     ],
     "modelNum": "65.4",
-    "popularityIndex": 231,
+    "popularityIndex": 234,
     "scorecardCount": 22,
-    "views": 231,
+    "views": 234,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -5983,9 +5985,9 @@
     "lockingMechanisms": [
       "Pin-tumbler"
     ],
-    "popularityIndex": 22,
+    "popularityIndex": 23,
     "scorecardCount": 2,
-    "views": 22,
+    "views": 23,
     "dateAdded": "2025-08-15T19:23:33.234Z",
     "media": [
       {
@@ -6058,9 +6060,9 @@
       "Unguttable"
     ],
     "modelNum": "85",
-    "popularityIndex": 164,
+    "popularityIndex": 166,
     "scorecardCount": 21,
-    "views": 164,
+    "views": 166,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -6945,9 +6947,9 @@
       "Unguttable",
       "Flickr Update"
     ],
-    "popularityIndex": 128,
+    "popularityIndex": 130,
     "scorecardCount": 22,
-    "views": 128,
+    "views": 130,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -7049,9 +7051,9 @@
     "features": [
       "Unguttable"
     ],
-    "popularityIndex": 11,
+    "popularityIndex": 13,
     "scorecardCount": 2,
-    "views": 11,
+    "views": 13,
     "dateAdded": "2025-11-23T19:59:27.061Z",
     "media": [
       {
@@ -7420,9 +7422,9 @@
     "features": [
       "Unguttable"
     ],
-    "popularityIndex": 16,
+    "popularityIndex": 17,
     "scorecardCount": 2,
-    "views": 16,
+    "views": 17,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -8362,7 +8364,7 @@
       "Pin-tumbler"
     ],
     "popularityIndex": 73,
-    "scorecardCount": 8,
+    "scorecardCount": 9,
     "views": 73,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
@@ -8602,9 +8604,9 @@
       "Unguttable"
     ],
     "modelNum": "150",
-    "popularityIndex": 703,
+    "popularityIndex": 706,
     "scorecardCount": 89,
-    "views": 703,
+    "views": 706,
     "currentBeltDate": "2026-08-30T12:00:00.000Z",
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
@@ -8879,9 +8881,9 @@
     ],
     "notes": "Due to unbalanced stacks, drivers may rest below shear, risking damage to the springs if that chamber is not picked.",
     "modelNum": "570",
-    "popularityIndex": 716,
+    "popularityIndex": 718,
     "scorecardCount": 117,
-    "views": 716,
+    "views": 718,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -9046,9 +9048,9 @@
       "Unguttable"
     ],
     "modelNum": "4150",
-    "popularityIndex": 77,
+    "popularityIndex": 78,
     "scorecardCount": 13,
-    "views": 77,
+    "views": 78,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -9859,8 +9861,8 @@
     "lockingMechanisms": [
       "Pin-tumbler"
     ],
-    "popularityIndex": 10,
-    "views": 10,
+    "popularityIndex": 11,
+    "views": 11,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -10531,9 +10533,9 @@
       "Picking Risk"
     ],
     "notes": "Due to unbalanced pin stacks, drivers in max lift chambers will rest below shear. This risks spring damage if the driver is not picked.",
-    "popularityIndex": 1077,
+    "popularityIndex": 1082,
     "scorecardCount": 153,
-    "views": 1077,
+    "views": 1082,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -10670,9 +10672,9 @@
     "features": [
       "Unguttable"
     ],
-    "popularityIndex": 161,
+    "popularityIndex": 162,
     "scorecardCount": 20,
-    "views": 161,
+    "views": 162,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -10833,9 +10835,9 @@
     "features": [
       "Unguttable"
     ],
-    "popularityIndex": 435,
+    "popularityIndex": 436,
     "scorecardCount": 58,
-    "views": 435,
+    "views": 436,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -10906,9 +10908,9 @@
       "Pin-tumbler"
     ],
     "modelNum": "83.4",
-    "popularityIndex": 213,
+    "popularityIndex": 215,
     "scorecardCount": 32,
-    "views": 213,
+    "views": 215,
     "currentBeltDate": "2026-08-30T12:00:00.000Z",
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
@@ -12427,9 +12429,9 @@
     "features": [
       "Unguttable"
     ],
-    "popularityIndex": 386,
+    "popularityIndex": 388,
     "scorecardCount": 40,
-    "views": 386,
+    "views": 388,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -12547,9 +12549,9 @@
     "lockingMechanisms": [
       "Pin-tumbler"
     ],
-    "popularityIndex": 1482,
-    "scorecardCount": 285,
-    "views": 1482,
+    "popularityIndex": 1488,
+    "scorecardCount": 286,
+    "views": 1488,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -12748,9 +12750,9 @@
       "Pin-tumbler"
     ],
     "notes": "The standard, non-bumpstop model of the American Lock 5200 can be distinguished by the angular shape of the bow of its key, compared to the rounded shape of the bumpstop keybow.",
-    "popularityIndex": 265,
+    "popularityIndex": 267,
     "scorecardCount": 36,
-    "views": 265,
+    "views": 267,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -12849,9 +12851,9 @@
     "lockingMechanisms": [
       "Pin-tumbler"
     ],
-    "popularityIndex": 49,
+    "popularityIndex": 50,
     "scorecardCount": 7,
-    "views": 49,
+    "views": 50,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -14459,9 +14461,9 @@
     "features": [
       "Unguttable"
     ],
-    "popularityIndex": 68,
+    "popularityIndex": 69,
     "scorecardCount": 10,
-    "views": 68,
+    "views": 69,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -14539,9 +14541,9 @@
     "features": [
       "Unguttable"
     ],
-    "popularityIndex": 81,
+    "popularityIndex": 83,
     "scorecardCount": 12,
-    "views": 81,
+    "views": 83,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -15133,9 +15135,9 @@
     "features": [
       "Unguttable"
     ],
-    "popularityIndex": 92,
+    "popularityIndex": 94,
     "scorecardCount": 9,
-    "views": 92,
+    "views": 94,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -15368,9 +15370,9 @@
       "Pin-tumbler"
     ],
     "notes": "** Green if picked to one shearline. Check the SFIC filming requirements in the [Reddit belt ranking page](https://www.reddit.com/r/lockpicking/wiki/beltranking/#wiki_sfic_filming_requirements).",
-    "popularityIndex": 19,
+    "popularityIndex": 20,
     "scorecardCount": 4,
-    "views": 19,
+    "views": 20,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -17374,9 +17376,9 @@
       "Latest Changelog"
     ],
     "notes": "IKON AKA Zeiss IKON - more info on [Lockwiki](https://www.lockwiki.com/index.php/IKON)",
-    "popularityIndex": 16,
+    "popularityIndex": 17,
     "scorecardCount": 3,
-    "views": 16,
+    "views": 17,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -17426,9 +17428,9 @@
     "features": [
       "Magnetic pins"
     ],
-    "popularityIndex": 9,
+    "popularityIndex": 10,
     "scorecardCount": 2,
-    "views": 9,
+    "views": 10,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -17633,9 +17635,9 @@
     "features": [
       "Flickr Update"
     ],
-    "popularityIndex": 59,
+    "popularityIndex": 60,
     "scorecardCount": 7,
-    "views": 59,
+    "views": 60,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -18311,9 +18313,9 @@
       "Unguttable"
     ],
     "modelNum": "410",
-    "popularityIndex": 898,
+    "popularityIndex": 900,
     "scorecardCount": 109,
-    "views": 898,
+    "views": 900,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -18597,9 +18599,9 @@
     "lockingMechanisms": [
       "Pin-tumbler"
     ],
-    "popularityIndex": 200,
+    "popularityIndex": 201,
     "scorecardCount": 24,
-    "views": 200,
+    "views": 201,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -18662,9 +18664,9 @@
     "features": [
       "Unguttable"
     ],
-    "popularityIndex": 85,
+    "popularityIndex": 86,
     "scorecardCount": 7,
-    "views": 85,
+    "views": 86,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -18920,9 +18922,9 @@
       "Active sidebar"
     ],
     "notes": "*** **Special Picking Requirement:** Must be raked prior to picking to reset pin combination",
-    "popularityIndex": 12,
-    "scorecardCount": 3,
-    "views": 12,
+    "popularityIndex": 13,
+    "scorecardCount": 4,
+    "views": 13,
     "dateAdded": "2025-09-29T22:09:57.767Z",
     "media": [
       {
@@ -19318,9 +19320,9 @@
     "features": [
       "Flickr Update"
     ],
-    "popularityIndex": 56,
+    "popularityIndex": 57,
     "scorecardCount": 17,
-    "views": 56,
+    "views": 57,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -19380,9 +19382,9 @@
     "lockingMechanisms": [
       "Pin-tumbler"
     ],
-    "popularityIndex": 236,
+    "popularityIndex": 237,
     "scorecardCount": 28,
-    "views": 236,
+    "views": 237,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -19479,9 +19481,9 @@
     "features": [
       "Flickr Update"
     ],
-    "popularityIndex": 23,
+    "popularityIndex": 24,
     "scorecardCount": 8,
-    "views": 23,
+    "views": 24,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -20184,9 +20186,9 @@
     "lockingMechanisms": [
       "Pin-tumbler"
     ],
-    "popularityIndex": 26,
+    "popularityIndex": 28,
     "scorecardCount": 4,
-    "views": 26,
+    "views": 28,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -20435,9 +20437,9 @@
     "lockingMechanisms": [
       "Dimple"
     ],
-    "popularityIndex": 17,
+    "popularityIndex": 18,
     "scorecardCount": 1,
-    "views": 17,
+    "views": 18,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -21115,9 +21117,9 @@
     "lockingMechanisms": [
       "Pin-tumbler"
     ],
-    "popularityIndex": 51,
+    "popularityIndex": 52,
     "scorecardCount": 13,
-    "views": 51,
+    "views": 52,
     "dateAdded": "2024-07-12T01:23:05.000Z",
     "media": [
       {
@@ -21221,9 +21223,9 @@
       "Rear tension"
     ],
     "notes": "Can be front tensioned and counterrotated",
-    "popularityIndex": 176,
+    "popularityIndex": 178,
     "scorecardCount": 25,
-    "views": 176,
+    "views": 178,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -21315,9 +21317,9 @@
       "Pin-tumbler"
     ],
     "notes": "** Blue if picked to one shearline. Check the SFIC filming requirements in the [Reddit belt ranking page](https://www.reddit.com/r/lockpicking/wiki/beltranking/#wiki_sfic_filming_requirements).",
-    "popularityIndex": 264,
+    "popularityIndex": 265,
     "scorecardCount": 24,
-    "views": 264,
+    "views": 265,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -22077,9 +22079,9 @@
     "lockingMechanisms": [
       "Dimple"
     ],
-    "popularityIndex": 26,
-    "scorecardCount": 9,
-    "views": 26,
+    "popularityIndex": 27,
+    "scorecardCount": 10,
+    "views": 27,
     "dateAdded": "2025-01-09T16:22:30.000Z",
     "media": [
       {
@@ -22303,9 +22305,9 @@
       "Trap element"
     ],
     "notes": "require 360° picking",
-    "popularityIndex": 15,
-    "scorecardCount": 8,
-    "views": 15,
+    "popularityIndex": 16,
+    "scorecardCount": 9,
+    "views": 16,
     "dateAdded": "2023-03-02T19:05:25.000Z",
     "media": [
       {
@@ -23307,9 +23309,9 @@
     "lockingMechanisms": [
       "Pin-tumbler"
     ],
-    "popularityIndex": 17,
+    "popularityIndex": 18,
     "scorecardCount": 2,
-    "views": 17,
+    "views": 18,
     "dateAdded": "2026-01-29T04:43:25.089Z",
     "media": [
       {
@@ -23905,9 +23907,9 @@
     "lockingMechanisms": [
       "Dimple"
     ],
-    "popularityIndex": 6,
+    "popularityIndex": 7,
     "scorecardCount": 2,
-    "views": 6,
+    "views": 7,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -23946,9 +23948,9 @@
     "features": [
       "Unguttable"
     ],
-    "popularityIndex": 133,
+    "popularityIndex": 136,
     "scorecardCount": 23,
-    "views": 133,
+    "views": 136,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -24905,9 +24907,9 @@
     "lockingMechanisms": [
       "Dimple"
     ],
-    "popularityIndex": 27,
-    "scorecardCount": 3,
-    "views": 27,
+    "popularityIndex": 29,
+    "scorecardCount": 4,
+    "views": 29,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -24971,9 +24973,9 @@
       "Interactive element",
       "Flickr Update"
     ],
-    "popularityIndex": 68,
-    "scorecardCount": 33,
-    "views": 68,
+    "popularityIndex": 70,
+    "scorecardCount": 34,
+    "views": 70,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -25853,7 +25855,7 @@
     ],
     "notes": "Dorma DC4300 can be found as Miller's Dorma",
     "popularityIndex": 13,
-    "scorecardCount": 2,
+    "scorecardCount": 3,
     "views": 13,
     "dateAdded": "2023-08-03T13:21:21.000Z",
     "media": [
@@ -26807,9 +26809,9 @@
     "features": [
       "Flickr Update"
     ],
-    "popularityIndex": 10,
-    "scorecardCount": 1,
-    "views": 10,
+    "popularityIndex": 11,
+    "scorecardCount": 2,
+    "views": 11,
     "dateAdded": "2026-08-07T15:07:44.518Z",
     "media": [
       {
@@ -27100,9 +27102,9 @@
     "lockingMechanisms": [
       "Pin-tumbler"
     ],
-    "popularityIndex": 146,
+    "popularityIndex": 147,
     "scorecardCount": 72,
-    "views": 146,
+    "views": 147,
     "dateAdded": "2023-02-27T16:29:21.000Z",
     "media": [
       {
@@ -28285,9 +28287,9 @@
       "Random mid tension"
     ],
     "notes": "Readily picked with front tension and counter-rotation",
-    "popularityIndex": 90,
+    "popularityIndex": 91,
     "scorecardCount": 19,
-    "views": 90,
+    "views": 91,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -29299,9 +29301,9 @@
     "lockingMechanisms": [
       "Pin-tumbler"
     ],
-    "popularityIndex": 15,
+    "popularityIndex": 16,
     "scorecardCount": 6,
-    "views": 15,
+    "views": 16,
     "dateAdded": "2023-03-02T19:05:25.000Z",
     "media": [
       {
@@ -30306,9 +30308,9 @@
     "lockingMechanisms": [
       "Pin-tumbler"
     ],
-    "popularityIndex": 827,
-    "scorecardCount": 234,
-    "views": 827,
+    "popularityIndex": 832,
+    "scorecardCount": 235,
+    "views": 832,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -31874,9 +31876,9 @@
       "Overmilling"
     ],
     "notes": "On the Yale B, a max lift (Yale 0) will cause the spooled driver to sit entirely within the plug, representing a possible spring risk.",
-    "popularityIndex": 155,
-    "scorecardCount": 41,
-    "views": 155,
+    "popularityIndex": 156,
+    "scorecardCount": 42,
+    "views": 156,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -32197,9 +32199,9 @@
     "lockingMechanisms": [
       "Dimple"
     ],
-    "popularityIndex": 12,
+    "popularityIndex": 14,
     "scorecardCount": 7,
-    "views": 12,
+    "views": 14,
     "dateAdded": "2023-12-28T18:48:59.000Z",
     "media": [
       {
@@ -32299,9 +32301,9 @@
       "Pin-tumbler"
     ],
     "notes": "** **Special Picking Requirement:** Must be picked to both operating and control in one take. Check the SFIC filming requirements in the [Reddit belt ranking page](https://www.reddit.com/r/lockpicking/wiki/beltranking/#wiki_sfic_filming_requirements). Exempt from rule regarding minimum master wafers",
-    "popularityIndex": 209,
+    "popularityIndex": 210,
     "scorecardCount": 31,
-    "views": 209,
+    "views": 210,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -32745,9 +32747,9 @@
     "features": [
       "Latest Changelog"
     ],
-    "popularityIndex": 64,
+    "popularityIndex": 65,
     "scorecardCount": 24,
-    "views": 64,
+    "views": 65,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -33373,9 +33375,9 @@
     "lockingMechanisms": [
       "Slider"
     ],
-    "popularityIndex": 39,
+    "popularityIndex": 40,
     "scorecardCount": 5,
-    "views": 39,
+    "views": 40,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -33465,9 +33467,9 @@
     "features": [
       "Flickr Update"
     ],
-    "popularityIndex": 12,
+    "popularityIndex": 11,
     "scorecardCount": 1,
-    "views": 12,
+    "views": 11,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -33891,9 +33893,9 @@
       "Trap element"
     ],
     "notes": "Requires 360° picking: these locks have traps that require some work to pick",
-    "popularityIndex": 35,
+    "popularityIndex": 34,
     "scorecardCount": 18,
-    "views": 35,
+    "views": 34,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -35548,7 +35550,7 @@
       "Flickr Update"
     ],
     "popularityIndex": 72,
-    "scorecardCount": 35,
+    "scorecardCount": 36,
     "views": 72,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
@@ -36208,9 +36210,9 @@
     "lockingMechanisms": [
       "Pin-tumbler"
     ],
-    "popularityIndex": 22,
+    "popularityIndex": 24,
     "scorecardCount": 4,
-    "views": 22,
+    "views": 24,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -36336,9 +36338,9 @@
       "Overmilling",
       "Flickr Update"
     ],
-    "popularityIndex": 77,
+    "popularityIndex": 78,
     "scorecardCount": 42,
-    "views": 77,
+    "views": 78,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -37675,9 +37677,9 @@
       "Sprung sliders",
       "Reverse sidebar"
     ],
-    "popularityIndex": 168,
+    "popularityIndex": 169,
     "scorecardCount": 40,
-    "views": 168,
+    "views": 169,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -38362,9 +38364,9 @@
       "Active sidebar",
       "False gates"
     ],
-    "popularityIndex": 60,
+    "popularityIndex": 59,
     "scorecardCount": 28,
-    "views": 60,
+    "views": 59,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -39564,9 +39566,9 @@
     "features": [
       "Magnetic sliders"
     ],
-    "popularityIndex": 44,
+    "popularityIndex": 45,
     "scorecardCount": 22,
-    "views": 44,
+    "views": 45,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -40562,7 +40564,7 @@
       "Tapered drivers"
     ],
     "popularityIndex": 84,
-    "scorecardCount": 41,
+    "scorecardCount": 42,
     "views": 84,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
@@ -41269,9 +41271,9 @@
     "lockingMechanisms": [
       "Dimple"
     ],
-    "popularityIndex": 19,
+    "popularityIndex": 20,
     "scorecardCount": 12,
-    "views": 19,
+    "views": 20,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -41423,9 +41425,9 @@
     "features": [
       "High pin count"
     ],
-    "popularityIndex": 37,
+    "popularityIndex": 38,
     "scorecardCount": 28,
-    "views": 37,
+    "views": 38,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -41541,9 +41543,9 @@
       "Interactive element",
       "Flickr Update"
     ],
-    "popularityIndex": 87,
+    "popularityIndex": 88,
     "scorecardCount": 37,
-    "views": 87,
+    "views": 88,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -42285,9 +42287,9 @@
       "Pin-tumbler"
     ],
     "notes": "** **Special Picking Requirement:** Must be picked to both shearlines in one take. Check the SFIC filming requirements in the [Reddit belt ranking page](https://www.reddit.com/r/lockpicking/wiki/beltranking/#wiki_sfic_filming_requirements) **AND** Must have a total number of security pins that is equal to or higher than the number of pin stacks (see [confirmed SFIC's with security pins](https://www.reddit.com/r/lockpicking/wiki/beltranking/#wiki_confirmed_sfic.27s_with_security_pins)",
-    "popularityIndex": 85,
+    "popularityIndex": 86,
     "scorecardCount": 13,
-    "views": 85,
+    "views": 86,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -43254,9 +43256,9 @@
     "features": [
       "High pin count"
     ],
-    "popularityIndex": 26,
+    "popularityIndex": 27,
     "scorecardCount": 21,
-    "views": 26,
+    "views": 27,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -43515,9 +43517,9 @@
       "Forked keypins",
       "Flickr Update"
     ],
-    "popularityIndex": 134,
+    "popularityIndex": 135,
     "scorecardCount": 38,
-    "views": 134,
+    "views": 135,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -44716,9 +44718,9 @@
       "Torpedo keypins",
       "Interactive element"
     ],
-    "popularityIndex": 80,
-    "scorecardCount": 28,
-    "views": 80,
+    "popularityIndex": 81,
+    "scorecardCount": 29,
+    "views": 81,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -45053,7 +45055,7 @@
       "Flickr Update"
     ],
     "popularityIndex": 57,
-    "scorecardCount": 34,
+    "scorecardCount": 35,
     "views": 57,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
@@ -45394,9 +45396,9 @@
     "lockingMechanisms": [
       "Pump/push"
     ],
-    "popularityIndex": 24,
+    "popularityIndex": 25,
     "scorecardCount": 8,
-    "views": 24,
+    "views": 25,
     "dateAdded": "2023-03-02T19:05:25.000Z",
     "media": [
       {
@@ -47513,7 +47515,7 @@
     ],
     "notes": "*** **Special Picking Requirement:** Must be raked prior to picking to reset pin combination",
     "popularityIndex": 109,
-    "scorecardCount": 23,
+    "scorecardCount": 24,
     "views": 109,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
@@ -48053,9 +48055,9 @@
       "Pin-in-pin"
     ],
     "searchKeywords": "multilock, mtl",
-    "popularityIndex": 159,
+    "popularityIndex": 160,
     "scorecardCount": 82,
-    "views": 159,
+    "views": 160,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -48137,9 +48139,9 @@
     "lockingMechanisms": [
       "Pump/push"
     ],
-    "popularityIndex": 22,
+    "popularityIndex": 23,
     "scorecardCount": 16,
-    "views": 22,
+    "views": 23,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -48349,9 +48351,9 @@
     "features": [
       "Rotating fingerpins"
     ],
-    "popularityIndex": 138,
+    "popularityIndex": 139,
     "scorecardCount": 46,
-    "views": 138,
+    "views": 139,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -48438,9 +48440,9 @@
       "Undercut milling",
       "Flickr Update"
     ],
-    "popularityIndex": 56,
+    "popularityIndex": 57,
     "scorecardCount": 30,
-    "views": 56,
+    "views": 57,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -49266,9 +49268,9 @@
       "Flickr Update"
     ],
     "notes": "Many keyway variations, warded spinners, rear profile spinner and profile discs",
-    "popularityIndex": 78,
-    "scorecardCount": 14,
-    "views": 78,
+    "popularityIndex": 79,
+    "scorecardCount": 15,
+    "views": 79,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -49353,9 +49355,9 @@
     "lockingMechanisms": [
       "Dimple"
     ],
-    "popularityIndex": 47,
+    "popularityIndex": 48,
     "scorecardCount": 20,
-    "views": 47,
+    "views": 48,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -49840,9 +49842,9 @@
       "False gates",
       "Sidepins"
     ],
-    "popularityIndex": 20,
+    "popularityIndex": 21,
     "scorecardCount": 12,
-    "views": 20,
+    "views": 21,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -50137,9 +50139,9 @@
     "lockingMechanisms": [
       "Dimple"
     ],
-    "popularityIndex": 47,
+    "popularityIndex": 48,
     "scorecardCount": 20,
-    "views": 47,
+    "views": 48,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -50531,9 +50533,9 @@
       "Flickr Update"
     ],
     "notes": "** **Special Picking Requirement:** Must be raked prior to picking to reset pin combination. Ideally assembled on video prior to picking.",
-    "popularityIndex": 76,
+    "popularityIndex": 77,
     "scorecardCount": 18,
-    "views": 76,
+    "views": 77,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -50709,9 +50711,9 @@
       "Shark fin keypins",
       "Flickr Update"
     ],
-    "popularityIndex": 65,
+    "popularityIndex": 67,
     "scorecardCount": 46,
-    "views": 65,
+    "views": 67,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -52102,9 +52104,9 @@
       "Slider"
     ],
     "notes": "IKON AKA Zeiss IKON - more info on [Lockwiki](https://www.lockwiki.com/index.php/IKON)",
-    "popularityIndex": 10,
+    "popularityIndex": 11,
     "scorecardCount": 4,
-    "views": 10,
+    "views": 11,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -52460,9 +52462,9 @@
     "features": [
       "High pin count"
     ],
-    "popularityIndex": 27,
+    "popularityIndex": 28,
     "scorecardCount": 4,
-    "views": 27,
+    "views": 28,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -52818,9 +52820,9 @@
     "features": [
       "High pin count"
     ],
-    "popularityIndex": 14,
+    "popularityIndex": 15,
     "scorecardCount": 5,
-    "views": 14,
+    "views": 15,
     "currentBeltDate": "2026-08-30T12:00:00.000Z",
     "dateAdded": "2025-04-18T14:26:37.611Z",
     "media": [
@@ -52951,9 +52953,9 @@
     "lockingMechanisms": [
       "Magnet"
     ],
-    "popularityIndex": 3,
-    "scorecardCount": 1,
-    "views": 3,
+    "popularityIndex": 4,
+    "scorecardCount": 2,
+    "views": 4,
     "dateAdded": "2023-05-05T09:34:27.000Z",
     "media": [
       {
@@ -52980,9 +52982,9 @@
     "features": [
       "High pin count"
     ],
-    "popularityIndex": 2,
+    "popularityIndex": 3,
     "scorecardCount": 3,
-    "views": 2,
+    "views": 3,
     "dateAdded": "2025-08-15T19:23:33.241Z",
     "media": [
       {
@@ -54214,9 +54216,9 @@
       "Sidepins",
       "Active sidebar"
     ],
-    "popularityIndex": 84,
+    "popularityIndex": 85,
     "scorecardCount": 44,
-    "views": 84,
+    "views": 85,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -54273,9 +54275,9 @@
       "Sidepins",
       "Active sidebar"
     ],
-    "popularityIndex": 73,
+    "popularityIndex": 74,
     "scorecardCount": 44,
-    "views": 73,
+    "views": 74,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -56154,7 +56156,7 @@
       "Active sidebar"
     ],
     "popularityIndex": 66,
-    "scorecardCount": 20,
+    "scorecardCount": 21,
     "views": 66,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
@@ -56251,9 +56253,9 @@
       "Active sidebar",
       "Flickr Update"
     ],
-    "popularityIndex": 160,
+    "popularityIndex": 162,
     "scorecardCount": 79,
-    "views": 160,
+    "views": 162,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -56449,9 +56451,9 @@
       "Serrated/threaded milling",
       "Flickr Update"
     ],
-    "popularityIndex": 104,
+    "popularityIndex": 106,
     "scorecardCount": 44,
-    "views": 104,
+    "views": 106,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -56700,9 +56702,9 @@
       "Gin spool drivers",
       "Undercut milling"
     ],
-    "popularityIndex": 47,
+    "popularityIndex": 48,
     "scorecardCount": 22,
-    "views": 47,
+    "views": 48,
     "dateAdded": "2023-02-27T16:29:21.000Z",
     "media": [
       {
@@ -57404,7 +57406,7 @@
       "Active sidebar"
     ],
     "popularityIndex": 98,
-    "scorecardCount": 50,
+    "scorecardCount": 51,
     "views": 98,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
@@ -59363,9 +59365,9 @@
       "Magnetic rotors"
     ],
     "notes": "IKON AKA Zeiss IKON - more info on [Lockwiki](https://www.lockwiki.com/index.php/IKON)",
-    "popularityIndex": 43,
+    "popularityIndex": 44,
     "scorecardCount": 7,
-    "views": 43,
+    "views": 44,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -60284,9 +60286,9 @@
       "Wafer"
     ],
     "notes": "** **Special Picking Requirement:** Must be picked clockwise.",
-    "popularityIndex": 4,
+    "popularityIndex": 5,
     "scorecardCount": 3,
-    "views": 4,
+    "views": 5,
     "dateAdded": "2025-06-10T16:49:06.292Z",
     "media": [
       {
@@ -60443,9 +60445,9 @@
       "High pin count",
       "Torpedo keypins"
     ],
-    "popularityIndex": 78,
+    "popularityIndex": 79,
     "scorecardCount": 21,
-    "views": 78,
+    "views": 79,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -61197,9 +61199,9 @@
       "Active sidebar"
     ],
     "notes": "IKON AKA Zeiss IKON - more info on [Lockwiki](https://www.lockwiki.com/index.php/IKON)",
-    "popularityIndex": 42,
+    "popularityIndex": 43,
     "scorecardCount": 28,
-    "views": 42,
+    "views": 43,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -61799,9 +61801,9 @@
     "features": [
       "High pin count"
     ],
-    "popularityIndex": 58,
-    "scorecardCount": 14,
-    "views": 58,
+    "popularityIndex": 59,
+    "scorecardCount": 15,
+    "views": 59,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -64378,9 +64380,9 @@
       "High pin count",
       "Flickr Update"
     ],
-    "popularityIndex": 53,
+    "popularityIndex": 54,
     "scorecardCount": 19,
-    "views": 53,
+    "views": 54,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -65847,6 +65849,8 @@
         "model": "Phone Padlock"
       }
     ],
+    "popularityIndex": 1,
+    "views": 1,
     "currentBeltDate": "2026-10-09T16:14:03.523Z",
     "dateAdded": "2026-10-09T16:14:03.523Z",
     "lastUpdated": "2026-10-09T16:14:04.140Z"
@@ -65991,8 +65995,8 @@
       }
     ],
     "version": "4 levers, pipe key",
-    "popularityIndex": 2,
-    "views": 2,
+    "popularityIndex": 3,
+    "views": 3,
     "currentBeltDate": "2026-10-09T16:14:03.523Z",
     "dateAdded": "2026-10-09T16:14:03.523Z",
     "lastUpdated": "2026-10-09T16:14:04.140Z"
@@ -66022,9 +66026,9 @@
         "model": "3-Row Cam Lock"
       }
     ],
-    "popularityIndex": 1,
+    "popularityIndex": 2,
     "scorecardCount": 1,
-    "views": 1,
+    "views": 2,
     "currentBeltDate": "2026-10-09T16:14:03.523Z",
     "dateAdded": "2026-10-09T16:14:03.523Z",
     "lastUpdated": "2026-10-09T16:14:04.140Z"
@@ -66879,9 +66883,9 @@
     "lockingMechanisms": [
       "Dimple"
     ],
-    "popularityIndex": 29,
+    "popularityIndex": 30,
     "scorecardCount": 7,
-    "views": 29,
+    "views": 30,
     "dateAdded": "2025-03-06T02:11:05.000Z",
     "media": [
       {
@@ -69534,6 +69538,8 @@
     "lockingMechanisms": [
       "Pump/push"
     ],
+    "popularityIndex": 1,
+    "views": 1,
     "currentBeltDate": "2026-10-12T23:33:54.101Z",
     "dateAdded": "2026-10-12T23:33:54.101Z",
     "lastUpdated": "2026-10-12T23:33:54.540Z"
@@ -69906,8 +69912,8 @@
     "lockingMechanisms": [
       "Pin-tumbler"
     ],
-    "popularityIndex": 1,
-    "views": 1,
+    "popularityIndex": 2,
+    "views": 2,
     "currentBeltDate": "2026-10-12T23:33:54.101Z",
     "dateAdded": "2026-10-12T23:33:54.101Z",
     "lastUpdated": "2026-10-12T23:33:54.540Z"
@@ -71108,8 +71114,8 @@
     "lockingMechanisms": [
       "Disc detainer"
     ],
-    "popularityIndex": 2,
-    "views": 2,
+    "popularityIndex": 3,
+    "views": 3,
     "currentBeltDate": "2026-10-12T23:33:54.102Z",
     "dateAdded": "2026-10-12T23:33:54.102Z",
     "lastUpdated": "2026-10-12T23:33:54.543Z"
@@ -71264,6 +71270,9 @@
     "lockingMechanisms": [
       "Pump/push"
     ],
+    "popularityIndex": 1,
+    "scorecardCount": 1,
+    "views": 1,
     "currentBeltDate": "2026-10-12T23:33:54.102Z",
     "dateAdded": "2026-10-12T23:33:54.102Z",
     "lastUpdated": "2026-10-12T23:33:54.543Z"
@@ -72497,8 +72506,9 @@
     "lockingMechanisms": [
       "PT+"
     ],
-    "popularityIndex": 1,
-    "views": 1,
+    "popularityIndex": 3,
+    "scorecardCount": 1,
+    "views": 3,
     "currentBeltDate": "2026-10-12T23:33:54.103Z",
     "dateAdded": "2026-10-12T23:33:54.103Z",
     "lastUpdated": "2026-10-12T23:33:54.545Z"
@@ -73360,6 +73370,8 @@
     "lockingMechanisms": [
       "Slider"
     ],
+    "popularityIndex": 1,
+    "views": 1,
     "currentBeltDate": "2026-10-12T23:33:54.103Z",
     "dateAdded": "2026-10-12T23:33:54.103Z",
     "lastUpdated": "2026-10-12T23:33:54.546Z"
@@ -73749,6 +73761,9 @@
     "lockingMechanisms": [
       "Wafer"
     ],
+    "popularityIndex": 1,
+    "scorecardCount": 1,
+    "views": 1,
     "dateAdded": "2026-09-18T17:33:33.219Z",
     "media": [
       {
