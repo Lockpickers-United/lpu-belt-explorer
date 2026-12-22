@@ -8,13 +8,14 @@ const RafflePotTable = ({summary, tableWidth, nameLength}) => {
     const navigate = useNavigate()
     const {getPotFromId} = useContext(DataContext)
 
+
     const columns = [
         {id: 'sortPotNumber', align: 'left', name: '#'},
         {id: 'title', align: 'left', name: 'Title'},
         {id: 'uniqueDonorCount', name: 'Donors', align: 'center', descending: true},
         {id: 'totalTickets', name: 'Tickets', align: 'center', descending: true}
     ]
-    const data = Object.keys(summary.pots).map(potId => {
+    const data = Object.keys(summary.pots || {}).map(potId => {
 
         const dataPot = getPotFromId(potId)
         if (!dataPot) return null

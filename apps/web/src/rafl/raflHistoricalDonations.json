@@ -1,284 +1,351 @@
 {
-  "years": [2023, 2024, 2025],
+  "years": [
+    2023,
+    2024,
+    2025,
+    2026
+  ],
   "daily": [
     {
       "2023": 2215,
       "2024": 901,
       "2025": 1025,
+      "2026": 844,
       "Day": 1,
       "2023cumulative": 2215,
       "2024cumulative": 901,
-      "2025cumulative": 1025
+      "2025cumulative": 1025,
+      "2026cumulative": 844
     },
     {
       "2023": 844,
       "2024": 435,
       "2025": 972,
+      "2026": 604,
       "Day": 2,
       "2023cumulative": 3059,
       "2024cumulative": 1336,
-      "2025cumulative": 1997
+      "2025cumulative": 1997,
+      "2026cumulative": 1448
     },
     {
       "2023": 838,
       "2024": 200,
       "2025": 981,
+      "2026": 427,
       "Day": 3,
       "2023cumulative": 3897,
       "2024cumulative": 1536,
-      "2025cumulative": 2978
+      "2025cumulative": 2978,
+      "2026cumulative": 1875
     },
     {
       "2023": 903,
       "2024": 262,
       "2025": 502,
+      "2026": 369,
       "Day": 4,
       "2023cumulative": 4800,
       "2024cumulative": 1798,
-      "2025cumulative": 3480
+      "2025cumulative": 3480,
+      "2026cumulative": 2244
     },
     {
       "2023": 300,
       "2024": 1150,
       "2025": 627,
+      "2026": 455,
       "Day": 5,
       "2023cumulative": 5100,
       "2024cumulative": 2948,
-      "2025cumulative": 4107
+      "2025cumulative": 4107,
+      "2026cumulative": 2699
     },
     {
       "2023": 506,
       "2024": 0,
       "2025": 114,
+      "2026": 698,
       "Day": 6,
       "2023cumulative": 5606,
       "2024cumulative": 2948,
-      "2025cumulative": 4221
+      "2025cumulative": 4221,
+      "2026cumulative": 3397
     },
     {
       "2023": 40,
       "2024": 818,
       "2025": 367,
+      "2026": 1292,
       "Day": 7,
       "2023cumulative": 5646,
       "2024cumulative": 3766,
-      "2025cumulative": 4588
+      "2025cumulative": 4588,
+      "2026cumulative": 4689
     },
     {
       "2023": 623,
       "2024": 680,
       "2025": 1755,
+      "2026": 376,
       "Day": 8,
       "2023cumulative": 6269,
       "2024cumulative": 4446,
-      "2025cumulative": 6343
+      "2025cumulative": 6343,
+      "2026cumulative": 5065
     },
     {
       "2023": 458,
       "2024": 400,
       "2025": 130,
+      "2026": 128,
       "Day": 9,
       "2023cumulative": 6727,
       "2024cumulative": 4846,
-      "2025cumulative": 6473
+      "2025cumulative": 6473,
+      "2026cumulative": 5193
     },
     {
       "2023": 125,
       "2024": 384,
       "2025": 195,
+      "2026": 64,
       "Day": 10,
       "2023cumulative": 6852,
       "2024cumulative": 5230,
-      "2025cumulative": 6668
+      "2025cumulative": 6668,
+      "2026cumulative": 5257
     },
     {
       "2023": 218,
       "2024": 250,
       "2025": 381,
+      "2026": 99,
       "Day": 11,
       "2023cumulative": 7070,
       "2024cumulative": 5480,
-      "2025cumulative": 7049
+      "2025cumulative": 7049,
+      "2026cumulative": 5356
     },
     {
       "2023": 181,
       "2024": 201,
       "2025": 110,
+      "2026": 235,
       "Day": 12,
       "2023cumulative": 7251,
       "2024cumulative": 5681,
-      "2025cumulative": 7159
+      "2025cumulative": 7159,
+      "2026cumulative": 5591
     },
     {
       "2023": 374,
       "2024": 271,
       "2025": 311,
+      "2026": 42,
       "Day": 13,
       "2023cumulative": 7625,
       "2024cumulative": 5952,
-      "2025cumulative": 7470
+      "2025cumulative": 7470,
+      "2026cumulative": 5633
     },
     {
       "2023": 385,
       "2024": 205,
       "2025": 585,
+      "2026": 55,
       "Day": 14,
       "2023cumulative": 8010,
       "2024cumulative": 6157,
-      "2025cumulative": 8055
+      "2025cumulative": 8055,
+      "2026cumulative": 5688
     },
     {
       "2023": 1351,
       "2024": 60,
       "2025": 331,
+      "2026": 491,
       "Day": 15,
       "2023cumulative": 9361,
       "2024cumulative": 6217,
-      "2025cumulative": 8386
+      "2025cumulative": 8386,
+      "2026cumulative": 6179
     },
     {
       "2023": 479,
       "2024": 66,
       "2025": 2091,
+      "2026": 658,
       "Day": 16,
       "2023cumulative": 9840,
       "2024cumulative": 6283,
-      "2025cumulative": 10477
+      "2025cumulative": 10477,
+      "2026cumulative": 6837
     },
     {
       "2023": 0,
       "2024": 5,
       "2025": 1000,
+      "2026": 501,
       "Day": 17,
       "2023cumulative": 9840,
       "2024cumulative": 6288,
-      "2025cumulative": 11477
+      "2025cumulative": 11477,
+      "2026cumulative": 7338
     },
     {
       "2023": 116,
       "2024": 560,
       "2025": 500,
+      "2026": 346,
       "Day": 18,
       "2023cumulative": 9956,
       "2024cumulative": 6848,
-      "2025cumulative": 11977
+      "2025cumulative": 11977,
+      "2026cumulative": 7684
     },
     {
       "2023": 525,
       "2024": 150,
       "2025": 429,
+      "2026": 1409,
       "Day": 19,
       "2023cumulative": 10481,
       "2024cumulative": 6998,
-      "2025cumulative": 12406
+      "2025cumulative": 12406,
+      "2026cumulative": 9093
     },
     {
       "2023": 860,
       "2024": 203,
       "2025": 384,
+      "2026": 278,
       "Day": 20,
       "2023cumulative": 11341,
       "2024cumulative": 7201,
-      "2025cumulative": 12790
+      "2025cumulative": 12790,
+      "2026cumulative": 9371
     },
     {
       "2023": 1158,
       "2024": 774,
       "2025": 52,
+      "2026": 480,
       "Day": 21,
       "2023cumulative": 12499,
       "2024cumulative": 7975,
-      "2025cumulative": 12842
+      "2025cumulative": 12842,
+      "2026cumulative": 9851
     },
     {
       "2023": 1554,
       "2024": 2922,
       "2025": 325,
+      "2026": 447,
       "Day": 22,
       "2023cumulative": 14053,
       "2024cumulative": 10897,
-      "2025cumulative": 13167
+      "2025cumulative": 13167,
+      "2026cumulative": 10298
     },
     {
       "2023": 525,
       "2024": 1158,
       "2025": 326,
+      "2026": 332,
       "Day": 23,
       "2023cumulative": 14578,
       "2024cumulative": 12055,
-      "2025cumulative": 13493
+      "2025cumulative": 13493,
+      "2026cumulative": 10630
     },
     {
       "2023": 499,
       "2024": 2358,
       "2025": 1202,
+      "2026": 441,
       "Day": 24,
       "2023cumulative": 15077,
       "2024cumulative": 14413,
-      "2025cumulative": 14695
+      "2025cumulative": 14695,
+      "2026cumulative": 11071
     },
     {
       "2023": 1162,
       "2024": 720,
       "2025": 3445,
+      "2026": 983,
       "Day": 25,
       "2023cumulative": 16239,
       "2024cumulative": 15133,
-      "2025cumulative": 18140
+      "2025cumulative": 18140,
+      "2026cumulative": 12054
     },
     {
       "2023": 3073,
       "2024": 1595,
       "2025": 1250,
+      "2026": 266,
       "Day": 26,
       "2023cumulative": 19312,
       "2024cumulative": 16728,
-      "2025cumulative": 19390
+      "2025cumulative": 19390,
+      "2026cumulative": 12320
     },
     {
       "2023": 3623,
       "2024": 481,
       "2025": 3852,
+      "2026": 449,
       "Day": 27,
       "2023cumulative": 22935,
       "2024cumulative": 17209,
-      "2025cumulative": 23242
+      "2025cumulative": 23242,
+      "2026cumulative": 12769
     },
     {
       "2023": 3817,
       "2024": 4468,
       "2025": 7133,
+      "2026": 2146,
       "Day": 28,
       "2023cumulative": 26752,
       "2024cumulative": 21677,
-      "2025cumulative": 30375
+      "2025cumulative": 30375,
+      "2026cumulative": 14915
     },
     {
       "2023": 408,
       "2024": 6921,
       "2025": 2606,
+      "2026": 4632,
       "Day": 29,
       "2023cumulative": 27160,
       "2024cumulative": 28598,
-      "2025cumulative": 32981
+      "2025cumulative": 32981,
+      "2026cumulative": 19547
     },
     {
       "2023": 827,
       "2024": 1414,
       "2025": 9912,
+      "2026": 7377,
       "Day": 30,
       "2023cumulative": 27987,
       "2024cumulative": 30012,
-      "2025cumulative": 42893
+      "2025cumulative": 42893,
+      "2026cumulative": 26924
     },
     {
       "2023": 13722,
       "2024": 3689,
       "2025": 10724,
+      "2026": 10260,
       "Day": 31,
       "2023cumulative": 41709,
       "2024cumulative": 33701,
-      "2025cumulative": 53617
+      "2025cumulative": 53617,
+      "2026cumulative": 37184
     }
   ]
 }

@@ -16,14 +16,13 @@ function RaffleCharitesPage() {
     const {accessInfo} = useAccess()
 
     const openInNewTab = useCallback((url) => {
-        const newWindow = window.open(url, '_blank', 'noopener,noreferrer')
-        if (newWindow) newWindow.opener = null
+        window.open(url, '_blank', 'noopener,noreferrer')
     }, [])
 
     const {isMobile} = useWindowSize()
     const currTextDesc = raflState === 'live' ? 'So Far' : 'Donations'
-    const prevText = !isMobile ? '2025 Contributions' : '2025'
-    const currText = !isMobile ? `2026 ${currTextDesc}` : '2026'
+    const prevText = !isMobile ? '2026 Donations' : '2026'
+    const currText = !isMobile ? `2027 ${currTextDesc}` : '2027'
 
     const shortName = useCallback((charity) => {
         const nameLength = !isMobile ? 99 : 99
@@ -34,11 +33,13 @@ function RaffleCharitesPage() {
     const showTotals = true
     let totalDonations2024 = 0
     let totalDonations2025 = 0
+    let totalDonations2026 = 0
     let totalDonations = 0
 
     const rows = visibleEntries.map(charity => {
         totalDonations2024 += charity.donations2024 || 0
         totalDonations2025 += charity.donations2025 || 0
+        totalDonations2026 += charity.donations2026 || 0
         totalDonations += charity.donations || 0
         return {
             ...charity,
@@ -59,6 +60,11 @@ function RaffleCharitesPage() {
                 currency: 'USD',
                 maximumSignificantDigits: 5
             }).format(totalDonations2025),
+            donations2026: new Intl.NumberFormat('en-US', {
+                style: 'currency',
+                currency: 'USD',
+                maximumSignificantDigits: 5
+            }).format(totalDonations2026),
             donations: new Intl.NumberFormat('en-US', {
                 style: 'currency',
                 currency: 'USD',
@@ -69,7 +75,7 @@ function RaffleCharitesPage() {
 
     const columns = [
         {id: 'displayName', align: 'left', name: 'Charity Name'},
-        {id: 'donations2025', name: prevText, align: 'center', displayField: 'donations2025text', descending: true}
+        {id: 'donations2026', name: prevText, align: 'center', displayField: 'donations2026text', descending: true}
     ]
 
     if (raflState !== 'preview') {

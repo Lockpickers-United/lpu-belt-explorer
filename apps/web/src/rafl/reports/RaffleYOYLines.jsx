@@ -13,6 +13,8 @@ const RaffleYOYLines = () => {
     const {isMobile} = useWindowSize()
     const {summary} = useContext(RaffleContext)
 
+    console.log('summary', summary)
+
     const subHeadStyle = {
         margin: '30px 0px 0px 0px',
         width: '100%',
@@ -34,12 +36,13 @@ const RaffleYOYLines = () => {
             <div style={{height: chartHeight, width: '100%'}}>
                 <RaffleYOYLine
                     chartdata={[
-                        {id: '2026', data: summary.lineDataCurrent.cumulativeDonations || []},
+                        {id: '2027', data: summary.lineDataCurrent.cumulativeDonations || []},
+                        {id: '2026', data: summary.historicalLineData.cumulativeDonations2026 || []},
                         {id: '2025', data: summary.historicalLineData.cumulativeDonations2025 || []},
                         {id: '2024', data: summary.historicalLineData.cumulativeDonations2024 || []},
                     ]}
                     chartHeight={chartHeight} showAxisBottom={true}
-                    colors={['#57bb20', '#777', '#555']} tickValues={5}
+                    colors={['#57bb20', '#777', '#555', '#444']} tickValues={5}
                 />
             </div>
         </React.Fragment>

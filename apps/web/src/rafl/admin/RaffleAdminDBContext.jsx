@@ -44,7 +44,9 @@ export function RaffleAdminDBProvider({children}) {
             setallRaffleEntries([])
             return
         }
-        const q = query(collection(db, 'raffle-entries'), where('status', '!=', 'deleted'))
+        const q = query(collection(db, 'raffle-entries'),
+            where('status', '!=', 'deleted'),
+            where('raflYear', '==', 2027))
         const unsubscribe = onSnapshot(q, querySnapshot => {
             const entries = []
             querySnapshot.forEach(docSnap => {

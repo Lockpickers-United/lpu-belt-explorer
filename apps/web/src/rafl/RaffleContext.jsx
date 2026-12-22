@@ -60,6 +60,8 @@ export function RaffleProvider({children}) {
 
     summary.years = raflHistoricalDonations.years
 
+    console.log('raflHistoricalDonations', raflHistoricalDonations.daily)
+
     summary.historicalDonations = useMemo(() => {
         return raflHistoricalDonations.daily.map(day => ({
             ...day,
@@ -177,7 +179,8 @@ export function RaffleProvider({children}) {
                 donations: summary.charities?.[entry.id]?.totalDonations,
                 donationsText: `$${summary.charities?.[entry.id]?.totalDonations}`,
                 donations2024text: entry.donations2024 ? '$' + entry.donations2024.toLocaleString() : '0',
-                donations2025text: entry.donations2025 ? '$' + entry.donations2025.toLocaleString() : '0'
+                donations2025text: entry.donations2025 ? '$' + entry.donations2025.toLocaleString() : '0',
+                donations2026text: entry.donations2026 ? '$' + entry.donations2026.toLocaleString() : '0'
             }))
             .filter(entry => !entry.disabled)
     }, [summary.charities])
