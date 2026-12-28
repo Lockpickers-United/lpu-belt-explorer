@@ -25,7 +25,7 @@
   "dependencies": {
     "@google-cloud/local-auth": "^3.0.1",
     "archiver": "^8.0.0",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "basic-ftp": "^6.2.1",
     "cors": "^2.8.6",
     "csv-parse": "^7.0.2",
