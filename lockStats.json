@@ -578,8 +578,8 @@
         "coverage": "82%"
       }
     ],
-    "uniqueImages": 4929,
-    "contributors": 329,
+    "uniqueImages": 4943,
+    "contributors": 334,
     "topPhotographers": [
       {
         "contributor": "LockPickingFisherman",
@@ -611,7 +611,7 @@
       },
       {
         "contributor": "Clefmentine",
-        "images": 90
+        "images": 89
       },
       {
         "contributor": "decoder",
@@ -738,6 +738,10 @@
         "images": 25
       },
       {
+        "contributor": "NoodleThumb",
+        "images": 25
+      },
+      {
         "contributor": "DigPicks",
         "images": 24
       },
@@ -768,10 +772,6 @@
       {
         "contributor": "Dig",
         "images": 21
-      },
-      {
-        "contributor": "NoodleThumb",
-        "images": 20
       },
       {
         "contributor": "Rev Chewie",
@@ -1170,6 +1170,10 @@
         "images": 5
       },
       {
+        "contributor": "NickPicks",
+        "images": 5
+      },
+      {
         "contributor": "Peregrine",
         "images": 5
       },
@@ -1207,6 +1211,10 @@
       },
       {
         "contributor": "EDF0101",
+        "images": 4
+      },
+      {
+        "contributor": "emergent_layer",
         "images": 4
       },
       {
@@ -1359,10 +1367,6 @@
       },
       {
         "contributor": "DuckFacts",
-        "images": 3
-      },
-      {
-        "contributor": "emergent_layer",
         "images": 3
       },
       {
@@ -1554,6 +1558,10 @@
         "images": 2
       },
       {
+        "contributor": "KnowTheBird",
+        "images": 2
+      },
+      {
         "contributor": "KraKen",
         "images": 2
       },
@@ -1567,10 +1575,6 @@
       },
       {
         "contributor": "N3rdL0rd",
-        "images": 2
-      },
-      {
-        "contributor": "NickPicks",
         "images": 2
       },
       {
@@ -1738,6 +1742,10 @@
         "images": 1
       },
       {
+        "contributor": "HJ",
+        "images": 1
+      },
+      {
         "contributor": "Holly Poer",
         "images": 1
       },
@@ -1870,6 +1878,10 @@
         "images": 1
       },
       {
+        "contributor": "spy-c",
+        "images": 1
+      },
+      {
         "contributor": "The Open Organisation of Lockpickers",
         "images": 1
       },
@@ -1882,11 +1894,19 @@
         "images": 1
       },
       {
+        "contributor": "Todd",
+        "images": 1
+      },
+      {
         "contributor": "TomManiac",
         "images": 1
       },
       {
         "contributor": "UrbanHawk",
+        "images": 1
+      },
+      {
+        "contributor": "Wild Billiam",
         "images": 1
       },
       {
@@ -26575,6 +26595,6 @@
   },
   "metadata": {
     "source": "import-data",
-    "updatedDateTime": "2026-12-28 20:24"
+    "updatedDateTime": "2026-12-29 17:12"
   }
 }
