@@ -50,7 +50,7 @@ export function RaffleProvider({children}) {
     const allDataLoaded = (!loading && !error && !!data)
     const {raflPreviewPots, raflPreviewVersion} = data || {}
 
-    const firstDate = dayjs('2025-09-01')
+    const firstDate = dayjs('2027-01-08')
     const entryDates = Object.keys(summary?.entriesByDate || {}).sort().reduce((acc, date) => {
         acc.startDate = acc.startDate ? dayjs(acc.startDate).isBefore(dayjs(date)) ? acc.startDate : date : date
         acc.endDate = acc.endDate ? dayjs(acc.endDate).isAfter(dayjs(date)) ? acc.endDate : date : date
@@ -59,9 +59,6 @@ export function RaffleProvider({children}) {
     const startDate = dayjs(entryDates.startDate).isAfter(firstDate) ? entryDates.startDate : firstDate.format('YYYY-MM-DD')
 
     summary.years = raflHistoricalDonations.years
-
-    console.log('raflHistoricalDonations', raflHistoricalDonations.daily)
-
     summary.historicalDonations = useMemo(() => {
         return raflHistoricalDonations.daily.map(day => ({
             ...day,

@@ -13,8 +13,6 @@ const RaffleYOYLines = () => {
     const {isMobile} = useWindowSize()
     const {summary} = useContext(RaffleContext)
 
-    console.log('summary', summary)
-
     const subHeadStyle = {
         margin: '30px 0px 0px 0px',
         width: '100%',
