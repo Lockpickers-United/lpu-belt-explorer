@@ -109,7 +109,10 @@
     "description": "",
     "descriptionContinued": "",
     "potContents": "- Arbiter bypass kit tools (except notched decoders and latch slipper)\n- Shackle-shims\n- Misfits toys set tools + case\n- 2 Sparrows tensioner-picks\n- \"Schlüsseldienst Polizei\" book by Multipick",
-    "category": [],
+    "category": [
+      "Tools",
+      "Picks"
+    ],
     "tags": [],
     "keywords": "",
     "contributedBy": [
@@ -148,7 +151,8 @@
     "descriptionContinued": "",
     "potContents": "- Sparrows Noobs Tubes\n- 6 Mok-Workshop segmented followers\n- 1x 3D printed follower and front loader\n- 1 metal follower (Huk gutting set)\n- Gutting wrench (Huk gutting set)\n- Pinning tweezers (Huk gutting set)\n- Gera 6500uc\n- Gera variant BK-3\n- Iseo F3",
     "category": [
-      "Locks"
+      "Locks",
+      "Tools"
     ],
     "tags": [],
     "keywords": "",
@@ -195,7 +199,9 @@
     "description": "",
     "descriptionContinued": "",
     "potContents": "Grav pick with the following attachments:\n- 2 rake profiles\n- 1 medium hook\n- 5 McNally profiles",
-    "category": [],
+    "category": [
+      "Picks"
+    ],
     "tags": [],
     "keywords": "",
     "contributedBy": [
@@ -233,7 +239,9 @@
     "description": "",
     "descriptionContinued": "",
     "potContents": "- Variety of picks and tensioners",
-    "category": [],
+    "category": [
+      "Picks"
+    ],
     "tags": [],
     "keywords": "",
     "contributedBy": [
@@ -344,7 +352,7 @@
     "displayName": "",
     "description": "",
     "descriptionContinued": "",
-    "potContents": "",
+    "potContents": "- 7 hats, chosen in winner order\n- Under 1 hat is the Medeco Bear and his Knox Medeco M3 padlock",
     "category": [
       "Swag"
     ],
@@ -400,7 +408,7 @@
     "displayName": "",
     "description": "",
     "descriptionContinued": "",
-    "potContents": "",
+    "potContents": "- Medeco Omega key\n- Medeco Key Club + Omega pamphlet paper weight",
     "category": [],
     "tags": [],
     "keywords": "",
@@ -585,14 +593,15 @@
     "displayName": "",
     "description": "Everything you need to start a hobby, develop an addiction, and question your life choices. All for a good cause. ",
     "descriptionContinued": "",
-    "potContents": "- Jimy Longs starter set \n- Jimy Longs 0.30, 0.40, .50 tok/bok turners\n- Jimy Longs 0.019 aggressive triple cycloid\n- Covert Instruments fng (2 keys) \n- 7 pin tubular lock (1 key) \n- Nuset 5 pin 30/10 euro (2 keys) \n- Kwikset residential (1 key) \n- Todd lock interior cut euro (no key, as seen on LockNoob's youtube channel) \n- disc detainer pick\n- acrylic disc detainer lock\n- Abus 72/40 with abus keyway (2 keys) \n- ASSA 700 oval in anchor las 802-2 (1 key) (multiple views pictured)\n- Stickers and chips\n- chain key on a keyring for fidgetting (no lock included)",
+    "potContents": "- Jimy Longs starter set \n- Jimy Longs 0.30, 0.40, .50 tok/bok turners\n- Jimy Longs 0.019 aggressive triple cycloid\n- Covert Instruments fng (2 keys) \n- 7 pin tubular lock (1 key) \n- Nuset 5 pin 30/10 euro (2 keys) \n- Kwikset residential (1 key) \n- Todd lock interior cut euro (no key, as seen on LockNoob's youtube channel) \n- disc detainer pick\n- acrylic disc detainer lock\n- Abus 72/40 with abus keyway (2 keys) \n- ASSA 700 oval in anchor las 802-2, cutaway (1 key) (multiple views pictured)\n- ASSA Neptun Cutaway\r\n- Robur\r\n- Schlage Everest \n- Stickers and chips\n- chain key on a keyring for fidgetting (no lock included)",
     "category": [],
     "tags": [],
     "keywords": "",
     "contributedBy": [
       "el.todd",
       "Rev Chewie",
-      "olyckan"
+      "olyckan",
+      "Craig 3.0"
     ],
     "country": [
       "USA"
@@ -1320,7 +1329,7 @@
     "displayName": "",
     "description": "",
     "descriptionContinued": "",
-    "potContents": "- One-of-one F1-inspired Phantom case handmade by Fantasm Industries",
+    "potContents": "- One-of-one F1-inspired Phantom case handmade by Fantasm Industries\n- Fantasm patch\n- Fantasm Industries pinning tray\n- Plug followers printed by Wild-Billiam\n- (Other tools in photos are for display only)",
     "category": [],
     "tags": [],
     "keywords": "",
@@ -1434,6 +1443,286 @@
     "shippingType": "No Intl. shipping",
     "shipsToUS": "Yes",
     "dateAdded": "12/28/26",
+    "startDate": "",
+    "endDate": ""
+  },
+  {
+    "id": "2027-034",
+    "year": 2027,
+    "potNumber": 0,
+    "title": "Fruit of the (euro) mill",
+    "winnerCount": 1,
+    "displayName": "",
+    "description": "Bonus BKS PZ 88 cutaway: XXX / 70 tickets",
+    "descriptionContinued": "",
+    "potContents": "- 1x euro lock holder milled from 16 mm POM \n- 1x disc detainer pinning tray (10 x 14 cm) milled from 10 mm POM with rubber feet \n- 1x dimple pin / pin tumbler pinning tray (9.4 x 12 cm) milled from 10 mm POM with rubber feet \n- CES 810 double euro, green belt\n- CES WM5, green belt, no key \n- Abus V14, blue belt, no key, mastered\n\nBONUS (70 tickets):\n- BKS PZ 88 cutaway",
+    "category": [],
+    "tags": [],
+    "keywords": "",
+    "contributedBy": [
+      "hunson"
+    ],
+    "country": [
+      "Germany"
+    ],
+    "shippingInfo": "15eur towards international shipping",
+    "splitShipping": "shippingNotSplit",
+    "splitShippingBoolean": true,
+    "shippingType": "Split Intl. shipping",
+    "shipsToUS": "Winner pays fees",
+    "dateAdded": "12/29/26",
+    "startDate": "",
+    "endDate": ""
+  },
+  {
+    "id": "2027-035",
+    "year": 2027,
+    "potNumber": 0,
+    "title": "44Δ - A1100 Cutaway",
+    "winnerCount": 1,
+    "displayName": "",
+    "description": "",
+    "descriptionContinued": "",
+    "potContents": "- 1x A1100 cutaway with mechanism labels",
+    "category": [],
+    "tags": [],
+    "keywords": "",
+    "contributedBy": [
+      "44 Delta"
+    ],
+    "country": [
+      "USA"
+    ],
+    "shippingInfo": "International shipping included",
+    "splitShipping": "shippingSplit",
+    "splitShippingBoolean": false,
+    "shippingType": "Intl. shipping included",
+    "shipsToUS": "Yes",
+    "dateAdded": "12/29/26",
+    "startDate": "",
+    "endDate": ""
+  },
+  {
+    "id": "2027-036",
+    "year": 2027,
+    "potNumber": 0,
+    "title": "Dental Care and Destruction",
+    "winnerCount": 1,
+    "displayName": "",
+    "description": "In honor of past RAFL pots, dental care is back on the menu. If you win, then you can choose one of the following electric toothbrushes: Oral-B Pro 1000 Rechargeable Electric Toothbrush or Philips Sonicare 4100 or 4200 Rechargeable Electric Toothbrush These were top rated by wirecutter https://www.nytimes.com/wirecutter/reviews/best-electric-toothbrush/. I will coordinate with you after the RAFL, so you can select the color or other wishes/options. If you are non-US based (congrats), then we can see about Amazon direct ship to match your country’s power requirements. Now for the destruction side….",
+    "descriptionContinued": "one very heavy lock. The S&G Environmental padlock with a 105 key and a nice chain for the swinging leverage required to inflict true dental destruction. The lock is operational, but well used. Expect it to be wiped clean of fingerprints, but the scratches and chain rust just provides that railroad character that we all love. disclaimer: Just don’t.",
+    "potContents": "Choose 1 tooth cleaner:\n- Oral-B Pro 1000 Rechargeable Electric Toothbrush\n- Philips Sonicare 4100 Rechargeable Electric Toothbrush\n- Philips Sonicare 4200 Rechargeable Electric Toothbrush\n\nPlus 1 tooth destroyer:\n- S&G Environmental padlock w/ 105 key and chain",
+    "category": [],
+    "tags": [],
+    "keywords": "",
+    "contributedBy": [
+      "F-eq-ma"
+    ],
+    "country": [
+      "USA"
+    ],
+    "shippingInfo": "International shipping included",
+    "splitShipping": "shippingSplit",
+    "splitShippingBoolean": false,
+    "shippingType": "Intl. shipping included",
+    "shipsToUS": "Yes",
+    "dateAdded": "12/31/26",
+    "startDate": "",
+    "endDate": ""
+  },
+  {
+    "id": "2027-037",
+    "year": 2027,
+    "potNumber": 0,
+    "title": "Drop/Marvel Black Panther Keyboard Keys",
+    "winnerCount": 1,
+    "displayName": "",
+    "description": "Do you have a custom mechanical keyboard whose keys are in a need of a refresh? Do you like purple? The winner will get new, albeit opened, full 101 key set from Drop’s collaboration with Marvel called Black Panther. ",
+    "descriptionContinued": "",
+    "potContents": "- Drop/Marvel Black Panther 101 key cap set",
+    "category": [],
+    "tags": [],
+    "keywords": "",
+    "contributedBy": [
+      "F-eq-ma"
+    ],
+    "country": [
+      "USA"
+    ],
+    "shippingInfo": "Domestic only (USA)",
+    "splitShipping": "shippingSplit",
+    "splitShippingBoolean": false,
+    "shippingType": "No Intl. shipping",
+    "shipsToUS": "Yes",
+    "dateAdded": "12/31/26",
+    "startDate": "",
+    "endDate": ""
+  },
+  {
+    "id": "2027-038",
+    "year": 2027,
+    "potNumber": 0,
+    "title": "SasPes Pot",
+    "winnerCount": 1,
+    "displayName": "",
+    "description": "",
+    "descriptionContinued": "",
+    "potContents": "1. Lock Wall Art - Titan Frame \n2. ASSA 500 (graduated spools - Green) \n3. ASSA d12 TrioVing level 1 (Brown) \n4. Lock Pinning Tray (ASSA 7 pins) \n5. Disk Lock Pinning Tray (Abloy Classic) \n6. Abloy High Profile (Red) \n7. Abloy Classic PL231 (Brown)",
+    "category": [],
+    "tags": [],
+    "keywords": "",
+    "contributedBy": [
+      "SasPes"
+    ],
+    "country": [
+      "Sweden"
+    ],
+    "shippingInfo": "International shipping included",
+    "splitShipping": "shippingSplit",
+    "splitShippingBoolean": false,
+    "shippingType": "Intl. shipping included",
+    "shipsToUS": "Winner pays fees",
+    "dateAdded": "12/31/26",
+    "startDate": "",
+    "endDate": ""
+  },
+  {
+    "id": "2027-039",
+    "year": 2027,
+    "potNumber": 0,
+    "title": "Intro to Lever Locks (2 Winners)",
+    "winnerCount": 1,
+    "displayName": "",
+    "description": "Two winners get a solid intro lever padlock and the tools to pick it. The Ace padlock is currently unranked but equivalent to a Squire 440 (yellow). Marson thinks it is one of the best intros to lever locks -- both pleasant to pick and not requiring as much tension as Squires usually do. The pick and tensioner sets are designed for easy picking in hand, if desired.",
+    "descriptionContinued": "",
+    "potContents": "Each winner: \n- Walsall Ace 910-8186 4-lever padlock w/ 2 keys (new) \n- Pipe tensioner (304 stainless-steel tubing) \n- Pickwire w/ lollipop (K&S music wire) ",
+    "category": [],
+    "tags": [],
+    "keywords": "",
+    "contributedBy": [
+      "Marson"
+    ],
+    "country": [
+      "USA"
+    ],
+    "shippingInfo": "$7 towards international shipping",
+    "splitShipping": "shippingNotSplit",
+    "splitShippingBoolean": true,
+    "shippingType": "Split Intl. shipping",
+    "shipsToUS": "Yes",
+    "dateAdded": "12/31/26",
+    "startDate": "",
+    "endDate": ""
+  },
+  {
+    "id": "2027-040",
+    "year": 2027,
+    "potNumber": 0,
+    "title": "Pot of Finland",
+    "winnerCount": 1,
+    "displayName": "",
+    "description": "Abloy Classic themed mug for your picking beverage of choice. Includes also some non-Abloy Finnish locks as introduction of more obscure side of Finnish locks: AVA furniture lock and Boda PT oval",
+    "descriptionContinued": "",
+    "potContents": "- Abloy Classic mug\n- AVA furniture lock\n- Boda PT oval",
+    "category": [],
+    "tags": [],
+    "keywords": "",
+    "contributedBy": [
+      "imaginary_unit"
+    ],
+    "country": [
+      "Finland"
+    ],
+    "shippingInfo": "International shipping included",
+    "splitShipping": "shippingSplit",
+    "splitShippingBoolean": false,
+    "shippingType": "Intl. shipping included",
+    "shipsToUS": "Yes",
+    "dateAdded": "12/31/26",
+    "startDate": "",
+    "endDate": ""
+  },
+  {
+    "id": "2027-041",
+    "year": 2027,
+    "potNumber": 0,
+    "title": "Bank Bags",
+    "winnerCount": 1,
+    "displayName": "",
+    "description": "Six different locked deposit bags. No keys included (who needs keys). Each winner gets 1 deposit bag!",
+    "descriptionContinued": "",
+    "potContents": "1st - Union Commerce Bank, Arco Lock \n2nd - First Eastern Bank, Arco Lock \n3rd - Hartley National Bank, Yale Lock \n4th -The Exchange National Bank, Chicago Lock \n5th - Generic Deposit Bag, Master \n6th - 1963 Deposit Bag, Arco Lock",
+    "category": [],
+    "tags": [],
+    "keywords": "",
+    "contributedBy": [
+      "KnowTheBird"
+    ],
+    "country": [
+      "USA"
+    ],
+    "shippingInfo": "International shipping included",
+    "splitShipping": "shippingSplit",
+    "splitShippingBoolean": false,
+    "shippingType": "Intl. shipping included",
+    "shipsToUS": "Yes",
+    "dateAdded": "12/31/26",
+    "startDate": "",
+    "endDate": ""
+  },
+  {
+    "id": "2027-042",
+    "year": 2027,
+    "potNumber": 0,
+    "title": "Chubb's Constructions",
+    "winnerCount": 1,
+    "displayName": "",
+    "description": "Chubb Detector with 2 keys. It is unranked, has 6 levers, is curtained, and has false gates. Also will come with an 1850 copy of the Minutes of Proceedings of the Institute of Civil Engineers Vol IX which contains John Chubb's \"On the Construction of Locks and Keys\" from the first year it was published. ",
+    "descriptionContinued": "The detector lever lock and dead bolt are working well, but work would be needed to install a knob to operate the spring loaded latch. It came with some additional hardware, can discuss with winner if they are interested in having it included in shipping.",
+    "potContents": "- Chubb Detector mortise, 2 keys\n- 1850 copy of the Minutes of Proceedings of the Institute of Civil Engineers Vol IX",
+    "category": [],
+    "tags": [],
+    "keywords": "",
+    "contributedBy": [
+      "KnowTheBird"
+    ],
+    "country": [
+      "USA"
+    ],
+    "shippingInfo": "50% towards international shipping",
+    "splitShipping": "shippingNotSplit",
+    "splitShippingBoolean": true,
+    "shippingType": "Split Intl. shipping",
+    "shipsToUS": "Yes",
+    "dateAdded": "12/31/26",
+    "startDate": "",
+    "endDate": ""
+  },
+  {
+    "id": "2027-043",
+    "year": 2027,
+    "potNumber": 0,
+    "title": "Lockwood Pack",
+    "winnerCount": 1,
+    "displayName": "",
+    "description": "Bonus mystery prize: XXX / 500 tickets",
+    "descriptionContinued": "",
+    "potContents": "All brand new in box:\n- 1x Pre ASSA Abloy Lockwood 234/45\n- 1x Pre ASSA Abloy Lockwood 234B45\n- 1x Lockwood ASSA Abloy 334B45\n- 1x Lockwood ASSA Abloy 334M45\n- 1x Lockwood 301/63\n\nBONUS (500 tickets):\n- Mystery prize!",
+    "category": [],
+    "tags": [],
+    "keywords": "",
+    "contributedBy": [
+      "Downundermonkey"
+    ],
+    "country": [
+      "Australia"
+    ],
+    "shippingInfo": "$100 AUD towards international shipping",
+    "splitShipping": "shippingNotSplit",
+    "splitShippingBoolean": true,
+    "shippingType": "Split Intl. shipping",
+    "shipsToUS": "Winner pays fees",
+    "dateAdded": "12/31/26",
     "startDate": "",
     "endDate": ""
   },

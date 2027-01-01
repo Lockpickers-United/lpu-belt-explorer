@@ -1371,12 +1371,12 @@
     ],
     "name": "Any lock with any tool",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 571,
+    "views": 572,
     "lastUpdated": "2025-03-19T15:44:57.276Z",
     "lockingMechanisms": [
       "Various"
     ],
-    "popularityIndex": 571,
+    "popularityIndex": 572,
     "scorecardCount": 129
   },
   "07034c0f": {
@@ -1431,9 +1431,9 @@
     ],
     "name": "Any Acrylic Padlock",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 1529,
+    "views": 1530,
     "lastUpdated": "2025-03-18T23:29:31.267Z",
-    "popularityIndex": 1529,
+    "popularityIndex": 1530,
     "scorecardCount": 111
   },
   "3ac43ea8": {
@@ -1932,11 +1932,11 @@
     ],
     "name": "Master Lock #3",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 1562,
+    "views": 1565,
     "lastUpdated": "2025-03-19T01:20:51.353Z",
     "modelNum": "3",
-    "popularityIndex": 1562,
-    "scorecardCount": 177
+    "popularityIndex": 1565,
+    "scorecardCount": 178
   },
   "dff62f52": {
     "id": "dff62f52",
@@ -2480,10 +2480,10 @@
     ],
     "name": "ABUS 55/30",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 412,
+    "views": 413,
     "lastUpdated": "2025-03-19T15:44:57.277Z",
     "modelNum": "55.3",
-    "popularityIndex": 412,
+    "popularityIndex": 413,
     "scorecardCount": 55
   },
   "693abee0": {
@@ -2531,11 +2531,11 @@
     "name": "ABUS 64Ti/30",
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "notes": "Includes 64Ti/20, 64Ti/25, 64Ti/30",
-    "views": 256,
+    "views": 257,
     "lastUpdated": "2025-03-19T01:20:51.354Z",
     "modelNum": "64.3",
-    "popularityIndex": 256,
-    "scorecardCount": 26
+    "popularityIndex": 257,
+    "scorecardCount": 27
   },
   "1ce31c29": {
     "id": "1ce31c29",
@@ -2872,7 +2872,7 @@
     "name": "ACE Laminated padlock",
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "version": "40mm or larger, 4 pins",
-    "views": 151,
+    "views": 152,
     "lastUpdated": "2025-03-19T15:44:57.277Z",
     "media": [
       {
@@ -2915,7 +2915,7 @@
     "relatedIds": [
       "200605b9"
     ],
-    "popularityIndex": 151,
+    "popularityIndex": 152,
     "scorecardCount": 19
   },
   "3a2ed5f3": {
@@ -3205,9 +3205,9 @@
         "fullSizeUrl": "https://live.staticflickr.com/65535/53881168221_698c6e5fcb_o.jpg"
       }
     ],
-    "views": 641,
+    "views": 643,
     "lastUpdated": "2025-03-19T01:20:51.354Z",
-    "popularityIndex": 641,
+    "popularityIndex": 643,
     "scorecardCount": 94
   },
   "50fbf666": {
@@ -3223,7 +3223,7 @@
     ],
     "name": "BSS",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 5,
+    "views": 6,
     "lastUpdated": "2025-03-19T01:20:51.354Z",
     "media": [
       {
@@ -3271,7 +3271,7 @@
         "url": "https://www.catalocks.eu/BSS%2C/BSS_118.html"
       }
     ],
-    "popularityIndex": 5,
+    "popularityIndex": 6,
     "scorecardCount": 4
   },
   "4d7dd1a0": {
@@ -4435,10 +4435,10 @@
     ],
     "name": "Master Lock 130, 9130 EURD",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 244,
+    "views": 245,
     "lastUpdated": "2025-03-19T15:44:57.278Z",
     "modelNum": "130",
-    "popularityIndex": 244,
+    "popularityIndex": 245,
     "scorecardCount": 32
   },
   "2455f0ae": {
@@ -4582,12 +4582,12 @@
     ],
     "name": "Master Lock 140 Series, 9140 EURD",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 1940,
+    "views": 1943,
     "lastUpdated": "2025-03-19T01:20:51.355Z",
     "modelNum": "140",
     "version": "Ex: 140, 141, 142, etc.",
-    "popularityIndex": 1940,
-    "scorecardCount": 261
+    "popularityIndex": 1943,
+    "scorecardCount": 263
   },
   "6af6f704": {
     "id": "6af6f704",
@@ -4850,9 +4850,9 @@
         "fullSizeUrl": "https://live.staticflickr.com/65535/54108366688_cdeac847da_o.jpg"
       }
     ],
-    "views": 480,
+    "views": 481,
     "lastUpdated": "2025-03-19T15:44:57.278Z",
-    "popularityIndex": 480,
+    "popularityIndex": 481,
     "scorecardCount": 59
   },
   "2936bb00": {
@@ -5725,10 +5725,10 @@
         "fullSizeUrl": "https://live.staticflickr.com/65535/53036128655_5071349b7f_o.jpg"
       }
     ],
-    "views": 99,
+    "views": 100,
     "lastUpdated": "2025-03-18T23:29:31.269Z",
     "modelNum": "54.5",
-    "popularityIndex": 99,
+    "popularityIndex": 100,
     "scorecardCount": 10
   },
   "632f4069": {
@@ -5811,11 +5811,11 @@
     ],
     "name": "ABUS 55/40",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 1111,
+    "views": 1114,
     "lastUpdated": "2025-03-19T01:20:51.356Z",
     "modelNum": "55.4",
-    "popularityIndex": 1111,
-    "scorecardCount": 158
+    "popularityIndex": 1114,
+    "scorecardCount": 159
   },
   "d7188e81": {
     "id": "d7188e81",
@@ -5930,11 +5930,11 @@
     ],
     "name": "ABUS 64Ti Titalium, MyLock T65AL, 70AL45",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 562,
+    "views": 561,
     "lastUpdated": "2025-03-19T01:20:51.356Z",
     "modelNum": "64",
-    "popularityIndex": 562,
-    "scorecardCount": 46
+    "popularityIndex": 561,
+    "scorecardCount": 48
   },
   "a0e50505": {
     "id": "a0e50505",
@@ -5991,10 +5991,10 @@
         "fullSizeUrl": "https://live.staticflickr.com/65535/53850899356_ea3a815b6f_o.jpg"
       }
     ],
-    "views": 235,
+    "views": 236,
     "lastUpdated": "2025-03-19T15:44:57.279Z",
     "modelNum": "65.4",
-    "popularityIndex": 235,
+    "popularityIndex": 236,
     "scorecardCount": 23
   },
   "3653f376": {
@@ -6547,7 +6547,7 @@
     ],
     "name": "Brinks Laminated Padlock",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 368,
+    "views": 370,
     "lastUpdated": "2025-03-19T15:44:57.277Z",
     "media": [
       {
@@ -6606,7 +6606,7 @@
       }
     ],
     "version": "Pin-Tumbler only, 40mm or larger, Weatherproof or not",
-    "popularityIndex": 368,
+    "popularityIndex": 370,
     "scorecardCount": 62
   },
   "171f76e9": {
@@ -7957,10 +7957,10 @@
     ],
     "name": "Master Lock 150, 160, 9150 EURD",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 709,
+    "views": 710,
     "lastUpdated": "2025-03-19T15:44:57.280Z",
     "modelNum": "150",
-    "popularityIndex": 709,
+    "popularityIndex": 710,
     "scorecardCount": 90,
     "currentBeltDate": "2026-08-30T12:00:00.000Z"
   },
@@ -8204,12 +8204,12 @@
         "fullSizeUrl": "https://live.staticflickr.com/65535/52977757532_f253bac324_o.jpg"
       }
     ],
-    "views": 720,
+    "views": 723,
     "lastUpdated": "2025-03-19T15:44:57.280Z",
     "notes": "Due to unbalanced stacks, drivers may rest below shear, risking damage to the springs if that chamber is not picked.",
     "modelNum": "570",
-    "popularityIndex": 720,
-    "scorecardCount": 117
+    "popularityIndex": 723,
+    "scorecardCount": 118
   },
   "9f832458": {
     "id": "9f832458",
@@ -9300,14 +9300,14 @@
     ],
     "name": "ABUS 72/40, 34CS55 Platinum",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 1085,
+    "views": 1087,
     "lastUpdated": "2025-03-19T15:44:57.281Z",
     "features": [
       "Picking Risk"
     ],
     "notes": "Due to unbalanced pin stacks, drivers in max lift chambers will rest below shear. This risks spring damage if the driver is not picked.",
     "version": "Guttable version",
-    "popularityIndex": 1085,
+    "popularityIndex": 1087,
     "scorecardCount": 153
   },
   "e42853c7": {
@@ -9383,9 +9383,9 @@
         "fullSizeUrl": "https://live.staticflickr.com/65535/53852715069_dcdcb370a5_o.jpg"
       }
     ],
-    "views": 163,
+    "views": 164,
     "lastUpdated": "2025-03-19T15:44:57.281Z",
-    "popularityIndex": 163,
+    "popularityIndex": 164,
     "scorecardCount": 20
   },
   "9ec8706c": {
@@ -9651,9 +9651,9 @@
     ],
     "name": "ABUS 80TI Titalium",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 438,
+    "views": 439,
     "lastUpdated": "2025-03-19T15:44:57.281Z",
-    "popularityIndex": 438,
+    "popularityIndex": 439,
     "scorecardCount": 58
   },
   "9da8ebe0": {
@@ -10682,7 +10682,7 @@
     ],
     "name": "ACE Brass Padlock",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 389,
+    "views": 390,
     "lastUpdated": "2025-03-18T23:29:31.270Z",
     "media": [
       {
@@ -10722,7 +10722,7 @@
         "fullSizeUrl": "https://live.staticflickr.com/65535/53851336065_53c7b1f37e_o.jpg"
       }
     ],
-    "popularityIndex": 389,
+    "popularityIndex": 390,
     "scorecardCount": 40
   },
   "200605b9": {
@@ -10743,7 +10743,7 @@
     ],
     "name": "ACE Laminated padlock",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 145,
+    "views": 147,
     "lastUpdated": "2025-03-18T23:29:31.270Z",
     "media": [
       {
@@ -10786,7 +10786,7 @@
     "relatedIds": [
       "abdf3acd"
     ],
-    "popularityIndex": 145,
+    "popularityIndex": 147,
     "scorecardCount": 24
   },
   "2ae1e0b8": {
@@ -10883,13 +10883,13 @@
     ],
     "name": "American Lock 1100 / A1100",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 1494,
+    "views": 1497,
     "lastUpdated": "2025-03-19T01:20:51.360Z",
     "relatedIds": [
       "1ae40987"
     ],
-    "popularityIndex": 1494,
-    "scorecardCount": 288
+    "popularityIndex": 1497,
+    "scorecardCount": 289
   },
   "b16ffe3f": {
     "id": "b16ffe3f",
@@ -14407,10 +14407,10 @@
     ],
     "name": "Master Lock 410 LOTO (Lockout Tagout)",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 905,
+    "views": 906,
     "lastUpdated": "2025-03-19T15:44:57.286Z",
     "modelNum": "410",
-    "popularityIndex": 905,
+    "popularityIndex": 906,
     "scorecardCount": 110
   },
   "366d5f50": {
@@ -15254,9 +15254,9 @@
     ],
     "name": "PACLOCK 90A",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 237,
+    "views": 238,
     "lastUpdated": "2025-03-19T15:44:57.286Z",
-    "popularityIndex": 237,
+    "popularityIndex": 238,
     "scorecardCount": 28
   },
   "31d68cd1": {
@@ -15322,7 +15322,7 @@
     ],
     "name": "PACLOCK UCS",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 43,
+    "views": 44,
     "lastUpdated": "2025-03-19T15:44:57.286Z",
     "media": [
       {
@@ -15344,7 +15344,7 @@
         "fullSizeUrl": "https://live.staticflickr.com/65535/52960016018_e63751bb27_o.jpg"
       }
     ],
-    "popularityIndex": 43,
+    "popularityIndex": 44,
     "scorecardCount": 8
   },
   "8f3f18d8": {
@@ -16102,7 +16102,9 @@
         "dateAdded": "2025-03-06T16:00:00.000Z",
         "fullSizeUrl": "https://live.staticflickr.com/65535/53173036833_7045249030_o.jpg"
       }
-    ]
+    ],
+    "popularityIndex": 1,
+    "views": 1
   },
   "1105b55d": {
     "id": "1105b55d",
@@ -16328,7 +16330,7 @@
     "name": "Any SFIC format lock",
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "notes": "** Blue if picked to one shearline. Check the SFIC filming requirements in the [Reddit belt ranking page](https://www.reddit.com/r/lockpicking/wiki/beltranking/#wiki_sfic_filming_requirements).",
-    "views": 266,
+    "views": 267,
     "lastUpdated": "2025-03-19T15:44:57.288Z",
     "media": [
       {
@@ -16449,8 +16451,8 @@
         "subtitleUrl": "https://www.youtube.com/@LockPickersUnited"
       }
     ],
-    "popularityIndex": 266,
-    "scorecardCount": 24
+    "popularityIndex": 267,
+    "scorecardCount": 25
   },
   "ea0efaca": {
     "id": "ea0efaca",
@@ -16765,7 +16767,7 @@
     ],
     "notes": "Randomized pinning",
     "popularityIndex": 117,
-    "scorecardCount": 20
+    "scorecardCount": 21
   },
   "3515caae": {
     "id": "3515caae",
@@ -19175,9 +19177,9 @@
     ],
     "name": "FAB 2000",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 5,
+    "views": 6,
     "lastUpdated": "2025-03-19T15:44:57.291Z",
-    "popularityIndex": 5,
+    "popularityIndex": 6,
     "scorecardCount": 3
   },
   "aee424c0": {
@@ -20161,7 +20163,7 @@
       "Random mid tension"
     ],
     "notes": "Readily picked with front tension and counter-rotation",
-    "views": 91,
+    "views": 92,
     "lastUpdated": "2025-03-19T15:44:57.292Z",
     "links": [
       {
@@ -20193,7 +20195,7 @@
         "fullSizeUrl": "https://live.staticflickr.com/65535/52863602492_e66d5eae21_o.jpg"
       }
     ],
-    "popularityIndex": 91,
+    "popularityIndex": 92,
     "scorecardCount": 19
   },
   "adc2d335": {
@@ -21169,9 +21171,9 @@
         "fullSizeUrl": "https://live.staticflickr.com/65535/52762020816_37dd37f219_o.jpg"
       }
     ],
-    "views": 89,
+    "views": 90,
     "lastUpdated": "2025-03-19T15:44:57.293Z",
-    "popularityIndex": 89,
+    "popularityIndex": 90,
     "scorecardCount": 12
   },
   "df8081fa": {
@@ -21605,9 +21607,9 @@
         "fullSizeUrl": "https://live.staticflickr.com/65535/53880309782_17ae6b095d_o.jpg"
       }
     ],
-    "views": 834,
+    "views": 835,
     "lastUpdated": "2025-03-19T15:44:57.293Z",
-    "popularityIndex": 834,
+    "popularityIndex": 835,
     "scorecardCount": 235
   },
   "74c225d1": {
@@ -21624,7 +21626,7 @@
     ],
     "name": "PACLOCK PL410",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 115,
+    "views": 116,
     "lastUpdated": "2025-03-19T15:44:57.293Z",
     "media": [
       {
@@ -21649,7 +21651,7 @@
     "features": [
       "Unguttable"
     ],
-    "popularityIndex": 115,
+    "popularityIndex": 116,
     "scorecardCount": 31
   },
   "ca6f4eaf": {
@@ -22666,7 +22668,7 @@
       "ebe9ee59"
     ],
     "popularityIndex": 52,
-    "scorecardCount": 25
+    "scorecardCount": 26
   },
   "a6a225e5": {
     "id": "a6a225e5",
@@ -22795,7 +22797,7 @@
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "notes": "** **Special Picking Requirement:** Must be picked to both operating and control in one take. Check the SFIC filming requirements in the [Reddit belt ranking page](https://www.reddit.com/r/lockpicking/wiki/beltranking/#wiki_sfic_filming_requirements). Exempt from rule regarding minimum master wafers",
     "version": "**",
-    "views": 210,
+    "views": 211,
     "lastUpdated": "2025-03-19T15:44:57.294Z",
     "media": [
       {
@@ -22970,8 +22972,8 @@
         "subtitleUrl": "https://www.youtube.com/@LockPickersUnited"
       }
     ],
-    "popularityIndex": 210,
-    "scorecardCount": 31
+    "popularityIndex": 211,
+    "scorecardCount": 32
   },
   "96fd610e": {
     "id": "96fd610e",
@@ -25786,7 +25788,7 @@
     ],
     "name": "Fichet 450",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 9,
+    "views": 10,
     "lastUpdated": "2025-03-19T15:44:57.297Z",
     "media": [
       {
@@ -25826,7 +25828,7 @@
         "fullSizeUrl": "https://live.staticflickr.com/65535/53055236308_2da97d5f3f_o.jpg"
       }
     ],
-    "popularityIndex": 9,
+    "popularityIndex": 10,
     "scorecardCount": 1
   },
   "7786832f": {
@@ -27566,7 +27568,7 @@
       "f1857cef"
     ],
     "popularityIndex": 61,
-    "scorecardCount": 49
+    "scorecardCount": 50
   },
   "883fb3cd": {
     "id": "883fb3cd",
@@ -28502,7 +28504,7 @@
     "lastUpdated": "2025-03-21T17:03:30.599Z",
     "searchKeywords": "multilock, mtl",
     "popularityIndex": 248,
-    "scorecardCount": 125
+    "scorecardCount": 126
   },
   "16906a6c": {
     "id": "16906a6c",
@@ -39600,7 +39602,7 @@
       "Rotating fingerpins"
     ],
     "popularityIndex": 34,
-    "scorecardCount": 12
+    "scorecardCount": 13
   },
   "80b0044b": {
     "id": "80b0044b",
@@ -41406,10 +41408,10 @@
     ],
     "name": "ASSA Twin Maximum, Twin Pro, Twin v10, Twin 2, Twin Global",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 105,
+    "views": 106,
     "lastUpdated": "2025-03-19T01:20:51.391Z",
-    "popularityIndex": 105,
-    "scorecardCount": 67
+    "popularityIndex": 106,
+    "scorecardCount": 68
   },
   "c8694f3a": {
     "id": "c8694f3a",
@@ -41477,9 +41479,9 @@
     ],
     "name": "ASSA Twin v10",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 44,
+    "views": 46,
     "lastUpdated": "2025-03-19T15:44:57.311Z",
-    "popularityIndex": 44,
+    "popularityIndex": 46,
     "scorecardCount": 23
   },
   "e3058619": {
@@ -46502,9 +46504,9 @@
     ],
     "name": "Opnus Memolis",
     "dateAdded": "2023-02-21T23:16:05.000Z",
-    "views": 39,
+    "views": 40,
     "lastUpdated": "2025-03-19T01:20:51.396Z",
-    "popularityIndex": 39,
+    "popularityIndex": 40,
     "scorecardCount": 10
   },
   "e151c916": {
@@ -49699,7 +49701,7 @@
     "version": "no blocker",
     "name": "Fichet 787",
     "dateAdded": "2023-03-02T19:05:25.000Z",
-    "views": 40,
+    "views": 41,
     "lastUpdated": "2025-03-18T23:29:31.283Z",
     "media": [
       {
@@ -49819,7 +49821,7 @@
       "Pump/push",
       "Lever/sidebar"
     ],
-    "popularityIndex": 40,
+    "popularityIndex": 41,
     "scorecardCount": 2
   },
   "d6e6039e": {
@@ -50851,7 +50853,7 @@
     "lockingMechanisms": [
       "Pin-tumbler"
     ],
-    "views": 75,
+    "views": 76,
     "lastUpdated": "2025-03-19T15:44:57.280Z",
     "media": [
       {
@@ -50874,7 +50876,7 @@
       }
     ],
     "modelNum": "1921",
-    "popularityIndex": 75,
+    "popularityIndex": 76,
     "scorecardCount": 16
   },
   "237f29c9": {
@@ -50941,7 +50943,7 @@
       "Pin-tumbler"
     ],
     "lastUpdated": "2025-03-18T23:29:31.286Z",
-    "views": 40,
+    "views": 41,
     "media": [
       {
         "title": "By: Tyler J. Thomas",
@@ -50974,7 +50976,7 @@
     "features": [
       "Under Review ⚑"
     ],
-    "popularityIndex": 40,
+    "popularityIndex": 41,
     "scorecardCount": 11
   },
   "00a2ff18": {
@@ -51603,7 +51605,7 @@
     "name": "Opnus XZ",
     "dateAdded": "2023-03-02T19:05:25.000Z",
     "lastUpdated": "2025-03-19T01:20:51.403Z",
-    "views": 25,
+    "views": 26,
     "features": [
       "High pin count"
     ],
@@ -51621,7 +51623,7 @@
     "lockingMechanisms": [
       "Dimple"
     ],
-    "popularityIndex": 25,
+    "popularityIndex": 26,
     "scorecardCount": 13
   },
   "9637ddde": {
@@ -60682,9 +60684,9 @@
         "fullSizeUrl": "https://live.staticflickr.com/65535/54305391516_cf0ba8bb46_o.jpg"
       }
     ],
-    "popularityIndex": 20,
+    "popularityIndex": 21,
     "scorecardCount": 9,
-    "views": 20
+    "views": 21
   },
   "1bba03a6": {
     "id": "1bba03a6",
@@ -62931,9 +62933,9 @@
     "notes": "****** **Special Picking Requirement:** Prior to picking, operate the lock with the key or rake pins to reset rotational orientation.",
     "name": "Medeco Original, Biaxial, M3 / Chubb Biaxial",
     "dateAdded": "2025-12-28T18:08:44.771Z",
-    "popularityIndex": 65,
+    "popularityIndex": 67,
     "scorecardCount": 16,
-    "views": 65
+    "views": 67
   },
   "c1026783": {
     "id": "c1026783",
@@ -62976,9 +62978,9 @@
     ],
     "name": "ASSA 500 / Ruko 500",
     "dateAdded": "2026-01-29T04:43:25.089Z",
-    "popularityIndex": 19,
+    "popularityIndex": 20,
     "scorecardCount": 3,
-    "views": 19
+    "views": 20
   },
   "2b5cc5d7": {
     "id": "2b5cc5d7",
@@ -63176,9 +63178,9 @@
     ],
     "name": "Bell Bike Lock",
     "dateAdded": "2026-08-06T03:59:39.966Z",
-    "popularityIndex": 2,
+    "popularityIndex": 3,
     "scorecardCount": 2,
-    "views": 2
+    "views": 3
   },
   "ed71438c": {
     "id": "ed71438c",
@@ -64047,9 +64049,9 @@
     "searchKeywords": "multilock, mtl",
     "name": "Mul-T-Lock 700",
     "dateAdded": "2026-09-01T00:58:56.480Z",
-    "popularityIndex": 7,
+    "popularityIndex": 8,
     "scorecardCount": 3,
-    "views": 7,
+    "views": 8,
     "currentBeltDate": "2026-08-30T12:00:00.000Z"
   },
   "fa0b5d10": {
@@ -64108,9 +64110,9 @@
     "lockingMechanisms": [
       "Wafer"
     ],
-    "popularityIndex": 1,
+    "popularityIndex": 2,
     "scorecardCount": 1,
-    "views": 1
+    "views": 2
   },
   "c34bd7b2": {
     "id": "c34bd7b2",
@@ -64733,8 +64735,8 @@
     "name": "Gege ANS-2",
     "currentBeltDate": "2026-10-11T11:34:47.287Z",
     "dateAdded": "2026-10-11T11:34:47.287Z",
-    "popularityIndex": 4,
-    "views": 4
+    "popularityIndex": 5,
+    "views": 5
   },
   "64c6e2d3": {
     "id": "64c6e2d3",
@@ -65004,8 +65006,8 @@
     "name": "Federal Lock 90a",
     "currentBeltDate": "2026-10-12T23:33:54.099Z",
     "dateAdded": "2026-10-12T23:33:54.099Z",
-    "popularityIndex": 4,
-    "views": 4,
+    "popularityIndex": 5,
+    "views": 5,
     "scorecardCount": 1
   },
   "0f9616db": {
@@ -65023,8 +65025,8 @@
     "name": "Federal 100G",
     "currentBeltDate": "2026-10-12T23:33:54.099Z",
     "dateAdded": "2026-10-12T23:33:54.099Z",
-    "popularityIndex": 2,
-    "views": 2
+    "popularityIndex": 3,
+    "views": 3
   },
   "fef612a9": {
     "id": "fef612a9",
@@ -65165,8 +65167,8 @@
     "name": "GOAL P",
     "currentBeltDate": "2026-10-12T23:33:54.100Z",
     "dateAdded": "2026-10-12T23:33:54.100Z",
-    "popularityIndex": 1,
-    "views": 1
+    "popularityIndex": 2,
+    "views": 2
   },
   "cc2c31c5": {
     "id": "cc2c31c5",
@@ -65365,7 +65367,8 @@
     "currentBeltDate": "2026-10-12T23:33:54.100Z",
     "dateAdded": "2026-10-12T23:33:54.100Z",
     "popularityIndex": 1,
-    "views": 1
+    "views": 1,
+    "scorecardCount": 1
   },
   "93a685a3": {
     "id": "93a685a3",
@@ -66657,8 +66660,8 @@
     "name": "Tostem / Lixil / U-Shin Showa WS",
     "currentBeltDate": "2026-10-12T23:33:54.104Z",
     "dateAdded": "2026-10-12T23:33:54.104Z",
-    "popularityIndex": 1,
-    "views": 1
+    "popularityIndex": 2,
+    "views": 2
   },
   "1333f3ac": {
     "id": "1333f3ac",
@@ -66988,9 +66991,9 @@
     "name": "Baton 5310",
     "currentBeltDate": "2026-10-26T19:45:46.477Z",
     "dateAdded": "2026-10-26T19:45:46.477Z",
-    "popularityIndex": 4,
+    "popularityIndex": 5,
     "scorecardCount": 3,
-    "views": 4
+    "views": 5
   },
   "dc7ef099": {
     "id": "dc7ef099",
