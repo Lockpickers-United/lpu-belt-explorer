@@ -186,7 +186,7 @@
     "donations2025": 228,
     "donations2026": 0,
     "donationsPrevious": 0,
-    "disabled": false
+    "disabled": true
   },
   {
     "id": "ch_CFF",
@@ -199,7 +199,7 @@
     "donations2025": 728,
     "donations2026": 0,
     "donationsPrevious": 0,
-    "disabled": false
+    "disabled": true
   },
   {
     "id": "ch_Canad",
@@ -278,7 +278,7 @@
     "donations2025": 540,
     "donations2026": 0,
     "donationsPrevious": 0,
-    "disabled": false
+    "disabled": true
   },
   {
     "id": "ch_Coven",
@@ -390,7 +390,7 @@
     "donations2025": 20,
     "donations2026": 0,
     "donationsPrevious": 0,
-    "disabled": false
+    "disabled": true
   },
   {
     "id": "ch_FeedM",
@@ -902,7 +902,7 @@
     "donations2025": 130,
     "donations2026": 0,
     "donationsPrevious": 0,
-    "disabled": false
+    "disabled": true
   },
   {
     "id": "ch_Polar",

@@ -620,9 +620,9 @@
       "Unguttable"
     ],
     "modelNum": "3",
-    "popularityIndex": 1565,
+    "popularityIndex": 1566,
     "scorecardCount": 178,
-    "views": 1565,
+    "views": 1566,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -1139,9 +1139,9 @@
       "Unguttable"
     ],
     "modelNum": "55.3",
-    "popularityIndex": 20,
+    "popularityIndex": 19,
     "scorecardCount": 2,
-    "views": 20,
+    "views": 19,
     "dateAdded": "2025-11-23T19:59:27.060Z",
     "media": [
       {
@@ -2163,9 +2163,9 @@
     "features": [
       "Unguttable"
     ],
-    "popularityIndex": 318,
+    "popularityIndex": 319,
     "scorecardCount": 40,
-    "views": 318,
+    "views": 319,
     "dateAdded": "2024-08-28T15:54:46.000Z",
     "media": [
       {
@@ -4234,9 +4234,9 @@
       "Unguttable"
     ],
     "modelNum": "140",
-    "popularityIndex": 1943,
+    "popularityIndex": 1945,
     "scorecardCount": 263,
-    "views": 1943,
+    "views": 1945,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -7052,9 +7052,9 @@
     "features": [
       "Unguttable"
     ],
-    "popularityIndex": 13,
+    "popularityIndex": 14,
     "scorecardCount": 2,
-    "views": 13,
+    "views": 14,
     "dateAdded": "2025-11-23T19:59:27.061Z",
     "media": [
       {
@@ -8883,7 +8883,7 @@
     "notes": "Due to unbalanced stacks, drivers may rest below shear, risking damage to the springs if that chamber is not picked.",
     "modelNum": "570",
     "popularityIndex": 723,
-    "scorecardCount": 118,
+    "scorecardCount": 119,
     "views": 723,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
@@ -10909,9 +10909,9 @@
       "Pin-tumbler"
     ],
     "modelNum": "83.4",
-    "popularityIndex": 216,
+    "popularityIndex": 217,
     "scorecardCount": 32,
-    "views": 216,
+    "views": 217,
     "currentBeltDate": "2026-08-30T12:00:00.000Z",
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
@@ -11264,9 +11264,9 @@
     "features": [
       "Unguttable"
     ],
-    "popularityIndex": 217,
+    "popularityIndex": 219,
     "scorecardCount": 26,
-    "views": 217,
+    "views": 219,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -11465,9 +11465,9 @@
     "lockingMechanisms": [
       "Dimple"
     ],
-    "popularityIndex": 24,
+    "popularityIndex": 25,
     "scorecardCount": 3,
-    "views": 24,
+    "views": 25,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -21226,9 +21226,9 @@
       "Rear tension"
     ],
     "notes": "Can be front tensioned and counterrotated",
-    "popularityIndex": 178,
+    "popularityIndex": 179,
     "scorecardCount": 25,
-    "views": 178,
+    "views": 179,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -22239,9 +22239,9 @@
     "lockingMechanisms": [
       "Dimple"
     ],
-    "popularityIndex": 19,
+    "popularityIndex": 18,
     "scorecardCount": 6,
-    "views": 19,
+    "views": 18,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -30592,9 +30592,9 @@
     "features": [
       "High pin count"
     ],
-    "popularityIndex": 10,
-    "scorecardCount": 5,
-    "views": 10,
+    "popularityIndex": 12,
+    "scorecardCount": 6,
+    "views": 12,
     "dateAdded": "2026-08-06T03:59:39.969Z",
     "media": [
       {
@@ -34747,9 +34747,9 @@
     "features": [
       "Latest Changelog"
     ],
-    "popularityIndex": 4,
+    "popularityIndex": 5,
     "scorecardCount": 2,
-    "views": 4,
+    "views": 5,
     "currentBeltDate": "2026-10-29T17:06:32.292Z",
     "dateAdded": "2026-10-09T23:22:45.036Z",
     "lastUpdated": "2026-10-29T17:06:32.740Z"
@@ -39244,9 +39244,9 @@
       "Flickr Update"
     ],
     "notes": "****** **Special Picking Requirement:** Prior to picking, operate the lock with the key or rake pins to reset rotational orientation.",
-    "popularityIndex": 329,
+    "popularityIndex": 330,
     "scorecardCount": 90,
-    "views": 329,
+    "views": 330,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
       {
@@ -47650,9 +47650,9 @@
       "Active sidebar"
     ],
     "notes": "****** **Special Picking Requirement:** Prior to picking, operate the lock with the key or rake pins to reset rotational orientation.",
-    "popularityIndex": 67,
+    "popularityIndex": 68,
     "scorecardCount": 16,
-    "views": 67,
+    "views": 68,
     "dateAdded": "2025-12-28T18:08:44.771Z",
     "media": [
       {
@@ -52006,7 +52006,7 @@
     ],
     "notes": "IKON AKA Zeiss IKON - more info on [Lockwiki](https://www.lockwiki.com/index.php/IKON)",
     "popularityIndex": 13,
-    "scorecardCount": 6,
+    "scorecardCount": 7,
     "views": 13,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
@@ -60364,7 +60364,7 @@
       "High pin count"
     ],
     "popularityIndex": 38,
-    "scorecardCount": 21,
+    "scorecardCount": 22,
     "views": 38,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
@@ -62930,7 +62930,7 @@
     ],
     "notes": "upgrade of MIWA PS",
     "popularityIndex": 48,
-    "scorecardCount": 18,
+    "scorecardCount": 19,
     "views": 48,
     "dateAdded": "2023-02-21T23:16:05.000Z",
     "media": [
@@ -70985,7 +70985,7 @@
       "Under Review ⚑",
       "High pin count"
     ],
-    "scorecardCount": 1,
+    "scorecardCount": 2,
     "dateAdded": "2023-08-03T13:21:21.000Z",
     "media": [
       {
