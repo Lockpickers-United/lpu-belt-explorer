@@ -27,7 +27,9 @@
     "shipsToUS": "Yes",
     "dateAdded": "12/9/26",
     "startDate": "",
-    "endDate": ""
+    "endDate": "",
+    "bonusPoint": null,
+    "bonusText": ""
   },
   {
     "id": "2027-002",
@@ -57,7 +59,9 @@
     "shipsToUS": "Winner pays fees",
     "dateAdded": "12/9/26",
     "startDate": "",
-    "endDate": ""
+    "endDate": "",
+    "bonusPoint": null,
+    "bonusText": ""
   },
   {
     "id": "2027-003",
@@ -88,6 +92,8 @@
     "dateAdded": "12/9/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: 2nd_choice",
@@ -129,6 +135,8 @@
     "dateAdded": "12/9/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: 2nd_choice",
@@ -170,6 +178,8 @@
     "dateAdded": "12/9/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: 2nd_choice",
@@ -218,6 +228,8 @@
     "dateAdded": "12/9/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: 2nd_choice",
@@ -258,6 +270,8 @@
     "dateAdded": "12/9/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: 2nd_choice",
@@ -300,6 +314,8 @@
     "dateAdded": "12/9/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: Madison",
@@ -372,6 +388,8 @@
     "dateAdded": "12/9/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: Bask",
@@ -426,6 +444,8 @@
     "dateAdded": "12/9/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: Bask",
@@ -480,6 +500,8 @@
     "dateAdded": "12/9/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: Bask",
@@ -534,6 +556,8 @@
     "dateAdded": "12/9/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: Bask",
@@ -573,6 +597,8 @@
     "dateAdded": "12/24/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": 150,
+    "bonusText": "8-pin Desmo cam lock cutaway",
     "media": [
       {
         "title": "By: HJ",
@@ -591,9 +617,9 @@
     "title": "From FNG to ASSAHolic: The ASSA-orted Pot",
     "winnerCount": 1,
     "displayName": "",
-    "description": "Bonus ASSA Neptun cutaway and Robur (XXX / 400)\n\nEverything you need to start a hobby, develop an addiction, and question your life choices. All for a good cause. ",
+    "description": "Everything you need to start a hobby, develop an addiction, and question your life choices. All for a good cause. ",
     "descriptionContinued": "",
-    "potContents": "- Jimy Longs starter set \n- Jimy Longs 0.30, 0.40, .50 tok/bok turners\n- Jimy Longs 0.019 aggressive triple cycloid\n- Covert Instruments fng (2 keys) \n- 7 pin tubular lock (1 key) \n- Nuset 5 pin 30/10 euro (2 keys) \n- Kwikset residential (1 key) \n- Todd lock interior cut euro (no key, as seen on LockNoob's youtube channel) \n- disc detainer pick\n- acrylic disc detainer lock\n- Abus 72/40 with abus keyway (2 keys) \n- ASSA 700 oval in anchor las 802-2, cutaway (1 key) (multiple views pictured)\n- Schlage Everest \n- Stickers and chips\n- chain key on a keyring for fidgetting (no lock included)\n\nBONUS (400 tickets):\n- ASSA Neptun Cutaway\n- Robur SDB lock",
+    "potContents": "- Jimy Longs starter set \n- Jimy Longs 0.30, 0.40, .50 tok/bok turners\n- Jimy Longs 0.019 aggressive triple cycloid\n- Covert Instruments fng (2 keys) \n- 7 pin tubular lock (1 key) \n- Nuset 5 pin 30/10 euro (2 keys) \n- Kwikset residential (1 key) \n- Todd lock interior cut euro (no key, as seen on LockNoob's youtube channel) \n- disc detainer pick\n- acrylic disc detainer lock\n- Abus 72/40 with abus keyway (2 keys) \n- ASSA 700 oval in anchor las 802-2, cutaway (1 key) (multiple views pictured)\n- Schlage Everest \n- Stickers and chips\n- chain key on a keyring for fidgetting (no lock included)",
     "category": [],
     "tags": [],
     "keywords": "",
@@ -614,6 +640,8 @@
     "dateAdded": "12/24/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": 400,
+    "bonusText": "ASSA Neptun cutaway and Robur SDB lock",
     "media": [
       {
         "title": "By: Todd",
@@ -651,7 +679,9 @@
     "shipsToUS": "Yes",
     "dateAdded": "12/9/26",
     "startDate": "",
-    "endDate": ""
+    "endDate": "",
+    "bonusPoint": null,
+    "bonusText": ""
   },
   {
     "id": "2027-016",
@@ -679,7 +709,9 @@
     "shipsToUS": "Yes",
     "dateAdded": "12/10/26",
     "startDate": "",
-    "endDate": ""
+    "endDate": "",
+    "bonusPoint": null,
+    "bonusText": ""
   },
   {
     "id": "2027-017",
@@ -711,6 +743,8 @@
     "dateAdded": "12/10/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: Ferf",
@@ -776,6 +810,8 @@
     "dateAdded": "12/10/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: Ferf",
@@ -822,6 +858,8 @@
     "dateAdded": "12/11/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: spy-c",
@@ -860,6 +898,8 @@
     "dateAdded": "12/11/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: FREAKYxSTYLEY",
@@ -916,6 +956,8 @@
     "dateAdded": "12/11/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: KnowTheBird",
@@ -962,6 +1004,8 @@
     "dateAdded": "12/12/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: LockLeisure",
@@ -1018,6 +1062,8 @@
     "dateAdded": "",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: NickPicks",
@@ -1073,7 +1119,9 @@
     "shipsToUS": "",
     "dateAdded": "",
     "startDate": "",
-    "endDate": ""
+    "endDate": "",
+    "bonusPoint": null,
+    "bonusText": ""
   },
   {
     "id": "2027-025",
@@ -1101,7 +1149,9 @@
     "shipsToUS": "",
     "dateAdded": "",
     "startDate": "",
-    "endDate": ""
+    "endDate": "",
+    "bonusPoint": null,
+    "bonusText": ""
   },
   {
     "id": "2027-026",
@@ -1130,6 +1180,8 @@
     "dateAdded": "12/19/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: Root163",
@@ -1167,7 +1219,9 @@
     "shipsToUS": "Yes",
     "dateAdded": "12/31/26",
     "startDate": "",
-    "endDate": ""
+    "endDate": "",
+    "bonusPoint": null,
+    "bonusText": ""
   },
   {
     "id": "2027-027",
@@ -1196,6 +1250,8 @@
     "dateAdded": "12/19/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: Rev Chewie",
@@ -1251,6 +1307,8 @@
     "dateAdded": "12/19/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: emergent_layer",
@@ -1299,6 +1357,8 @@
     "dateAdded": "12/21/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: Locksmaxxing",
@@ -1337,6 +1397,8 @@
     "dateAdded": "12/26/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: Wild Billiam",
@@ -1375,6 +1437,8 @@
     "dateAdded": "12/26/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: Fantasm",
@@ -1469,6 +1533,8 @@
     "dateAdded": "12/27/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: NoodleThumb",
@@ -1539,6 +1605,8 @@
     "dateAdded": "12/28/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: LockpickingDev",
@@ -1565,9 +1633,9 @@
     "title": "Fruit of the (euro) mill",
     "winnerCount": 1,
     "displayName": "",
-    "description": "Bonus BKS PZ 88 cutaway: XXX / 70 tickets",
+    "description": "",
     "descriptionContinued": "",
-    "potContents": "- 1x euro lock holder milled from 16 mm POM \n- 1x disc detainer pinning tray (10 x 14 cm) milled from 10 mm POM with rubber feet \n- 1x dimple pin / pin tumbler pinning tray (9.4 x 12 cm) milled from 10 mm POM with rubber feet \n- CES 810 double euro, green belt\n- CES WM5, green belt, no key \n- Abus V14, blue belt, no key, mastered\n\nBONUS (70 tickets):\n- BKS PZ 88 cutaway",
+    "potContents": "- 1x euro lock holder milled from 16 mm POM \n- 1x disc detainer pinning tray (10 x 14 cm) milled from 10 mm POM with rubber feet \n- 1x dimple pin / pin tumbler pinning tray (9.4 x 12 cm) milled from 10 mm POM with rubber feet \n- CES 810 double euro, green belt\n- CES WM5, green belt, no key \n- Abus V14, blue belt, no key, mastered",
     "category": [],
     "tags": [],
     "keywords": "",
@@ -1585,6 +1653,8 @@
     "dateAdded": "12/29/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": 70,
+    "bonusText": "BKS PZ 88 cutaway",
     "media": [
       {
         "title": "By: hunson",
@@ -1631,6 +1701,8 @@
     "dateAdded": "12/29/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: 44-Delta",
@@ -1692,7 +1764,9 @@
     "shipsToUS": "Yes",
     "dateAdded": "12/31/26",
     "startDate": "",
-    "endDate": ""
+    "endDate": "",
+    "bonusPoint": null,
+    "bonusText": ""
   },
   {
     "id": "2027-037",
@@ -1720,7 +1794,9 @@
     "shipsToUS": "Yes",
     "dateAdded": "12/31/26",
     "startDate": "",
-    "endDate": ""
+    "endDate": "",
+    "bonusPoint": null,
+    "bonusText": ""
   },
   {
     "id": "2027-038",
@@ -1749,6 +1825,8 @@
     "dateAdded": "12/31/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: SasPes",
@@ -1786,7 +1864,9 @@
     "shipsToUS": "Yes",
     "dateAdded": "12/31/26",
     "startDate": "",
-    "endDate": ""
+    "endDate": "",
+    "bonusPoint": null,
+    "bonusText": ""
   },
   {
     "id": "2027-040",
@@ -1815,6 +1895,8 @@
     "dateAdded": "12/31/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: imaginary_unit",
@@ -1869,6 +1951,8 @@
     "dateAdded": "12/31/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: KnowTheBird",
@@ -1915,6 +1999,8 @@
     "dateAdded": "12/31/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
+    "bonusText": "",
     "media": [
       {
         "title": "By: KnowTheBird",
@@ -1997,9 +2083,9 @@
     "title": "Lockwood Pack",
     "winnerCount": 1,
     "displayName": "",
-    "description": "Bonus mystery prize: XXX / 500 tickets",
+    "description": "",
     "descriptionContinued": "",
-    "potContents": "All brand new in box:\n- 1x Pre ASSA Abloy Lockwood 234/45\n- 1x Pre ASSA Abloy Lockwood 234B45\n- 1x Lockwood ASSA Abloy 334B45\n- 1x Lockwood ASSA Abloy 334M45\n- 1x Lockwood 301/63\n\nBONUS (500 tickets):\n- Mystery prize!",
+    "potContents": "All brand new in box:\n- 1x Pre ASSA Abloy Lockwood 234/45\n- 1x Pre ASSA Abloy Lockwood 234B45\n- 1x Lockwood ASSA Abloy 334B45\n- 1x Lockwood ASSA Abloy 334M45\n- 1x Lockwood 301/63",
     "category": [],
     "tags": [],
     "keywords": "",
@@ -2017,6 +2103,8 @@
     "dateAdded": "12/31/26",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": 500,
+    "bonusText": "Mystery prize!",
     "media": [
       {
         "title": "By: Downundermonkey",
@@ -2059,9 +2147,9 @@
     "title": "This and That",
     "winnerCount": 1,
     "displayName": "",
-    "description": "Bonus Abloy group lock box: XXX / 200 tickets",
+    "description": "",
     "descriptionContinued": "",
-    "potContents": "- Diebolt 497 safe deposit lock with cutaway\n- VSR 3 Row\n- Bovii Dimple LOTO\n- Zarker A40\n- Mul-T-Lock Interactive (spools)\n- Kaba Aura\n- Tostem DN (7 levers)\n- Camlock 10 pin tubular \n- Kaba 8 (3 row, purple)\n- BKS 88 (no key)\n\nBONUS (200 tickets):\n- Abloy Classic group lock box",
+    "potContents": "- Diebolt 497 safe deposit lock with cutaway\n- VSR 3 Row\n- Bovii Dimple LOTO\n- Zarker A40\n- Mul-T-Lock Interactive (spools)\n- Kaba Aura\n- Tostem DN (7 levers)\n- Camlock 10 pin tubular \n- Kaba 8 (3 row, purple)\n- BKS 88 (no key)",
     "category": [],
     "tags": [],
     "keywords": "",
@@ -2078,7 +2166,9 @@
     "shipsToUS": "Winner pays fees",
     "dateAdded": "12/31/26",
     "startDate": "",
-    "endDate": ""
+    "endDate": "",
+    "bonusPoint": 200,
+    "bonusText": "Abloy Classic group lock box"
   },
   {
     "id": "2027-045",
@@ -2087,9 +2177,9 @@
     "title": "The Ticket Hole",
     "winnerCount": 1,
     "displayName": "",
-    "description": "A large gaping hole that can only be filled with tickets.\n\nBonus: A hole full of tickets (XXX / 10000 tickets)",
+    "description": "A large gaping hole that can only be filled with tickets.",
     "descriptionContinued": "",
-    "potContents": "- Literally nothing\n\nBONUS (10000 tickets):\n- Maybe still nothing",
+    "potContents": "- Literally nothing",
     "category": [],
     "tags": [],
     "keywords": "",
@@ -2106,7 +2196,9 @@
     "shipsToUS": "Yes",
     "dateAdded": "12/31/26",
     "startDate": "",
-    "endDate": ""
+    "endDate": "",
+    "bonusPoint": 10000,
+    "bonusText": "Maybe still nothing"
   },
   {
     "id": "2027-047",
@@ -2134,7 +2226,9 @@
     "shipsToUS": "Yes",
     "dateAdded": "12/31/26",
     "startDate": "",
-    "endDate": ""
+    "endDate": "",
+    "bonusPoint": null,
+    "bonusText": ""
   },
   {
     "id": "2026-052",
@@ -2166,7 +2260,8 @@
     "shipsToUS": "Yes",
     "dateAdded": "20260110",
     "startDate": "",
-    "endDate": "11/24/2026"
+    "endDate": "11/24/2026",
+    "bonusPoint": null
   },
   {
     "id": "2026-015",
@@ -2198,7 +2293,8 @@
     "shipsToUS": "Yes",
     "dateAdded": "20251202",
     "startDate": "",
-    "endDate": ""
+    "endDate": "",
+    "bonusPoint": null
   },
   {
     "id": "2026-016",
@@ -2230,7 +2326,8 @@
     "shipsToUS": "Yes",
     "dateAdded": "20251202",
     "startDate": "",
-    "endDate": ""
+    "endDate": "",
+    "bonusPoint": null
   },
   {
     "id": "2026-027",
@@ -2262,7 +2359,8 @@
     "shipsToUS": "Yes",
     "dateAdded": "20260118",
     "startDate": "",
-    "endDate": ""
+    "endDate": "",
+    "bonusPoint": null
   },
   {
     "id": "2026-039",
@@ -2300,6 +2398,7 @@
     "dateAdded": "20251222",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: Law Lock Tools",
@@ -2392,6 +2491,7 @@
     "dateAdded": "20251206",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: elocksmith",
@@ -2444,6 +2544,7 @@
     "dateAdded": "20251212",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: The Open Organisation of Lockpickers",
@@ -2503,6 +2604,7 @@
     "dateAdded": "20260110",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: Fantasm Industries",
@@ -2563,6 +2665,7 @@
     "dateAdded": "20251202",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: Sarius",
@@ -2711,6 +2814,7 @@
     "dateAdded": "20260111",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: Thegamingbug",
@@ -2810,6 +2914,7 @@
     "dateAdded": "20251222",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: Ratyoke",
@@ -2854,6 +2959,7 @@
     "dateAdded": "",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: BurnB1",
@@ -2903,6 +3009,7 @@
     "dateAdded": "",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: BurnB1",
@@ -2946,6 +3053,7 @@
     "dateAdded": "20251216",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: Badger",
@@ -3012,6 +3120,7 @@
     "dateAdded": "20260111",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: CollateralTech",
@@ -3104,6 +3213,7 @@
     "dateAdded": "20260111",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: LockpickingDev",
@@ -3180,6 +3290,7 @@
     "dateAdded": "20251220",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: 4550",
@@ -3246,6 +3357,7 @@
     "dateAdded": "20260105",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: bask",
@@ -3288,6 +3400,7 @@
     "dateAdded": "20251231",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: bask",
@@ -3364,6 +3477,7 @@
     "dateAdded": "20251126",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: H.J",
@@ -3408,6 +3522,7 @@
     "dateAdded": "20251220",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: imaginary_unit",
@@ -3451,6 +3566,7 @@
     "dateAdded": "20260118",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: Craig 3.0",
@@ -3501,6 +3617,7 @@
     "dateAdded": "20260118",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: Craig 3.0",
@@ -3546,6 +3663,7 @@
     "dateAdded": "20251201",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: SasPes",
@@ -3588,6 +3706,7 @@
     "dateAdded": "20251204",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: spoon",
@@ -3630,6 +3749,7 @@
     "dateAdded": "20251222",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: spoon",
@@ -3670,6 +3790,7 @@
     "dateAdded": "20251204",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: NoodleThumb",
@@ -3793,6 +3914,7 @@
     "dateAdded": "20251127",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: Granny",
@@ -3844,6 +3966,7 @@
     "dateAdded": "20251226",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: bask",
@@ -3887,6 +4010,7 @@
     "dateAdded": "20251206",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: Craig 3.0",
@@ -3957,6 +4081,7 @@
     "dateAdded": "20260113",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: downundermonkey",
@@ -3995,6 +4120,7 @@
     "dateAdded": "20260117",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: HVLogic",
@@ -4038,6 +4164,7 @@
     "dateAdded": "20251207",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: bask",
@@ -4100,6 +4227,7 @@
     "dateAdded": "20251220",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: OnlyPins",
@@ -4168,6 +4296,7 @@
     "dateAdded": "20251202",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: Lockleisure",
@@ -4212,6 +4341,7 @@
     "dateAdded": "20251212",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: Atti182",
@@ -4302,6 +4432,7 @@
     "dateAdded": "",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: Wyte",
@@ -4344,6 +4475,7 @@
     "dateAdded": "20250118",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: Nightmare",
@@ -4411,6 +4543,7 @@
     "dateAdded": "20251216",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: infinitelyExplosive",
@@ -4478,6 +4611,7 @@
     "dateAdded": "",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: Wild-Billiam",
@@ -4519,6 +4653,7 @@
     "dateAdded": "20251220",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: Picksmith",
@@ -4596,6 +4731,7 @@
     "dateAdded": "20251220",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: Powhoundgabe",
@@ -4648,6 +4784,7 @@
     "dateAdded": "20251221",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: decoder",
@@ -4724,6 +4861,7 @@
     "dateAdded": "20251221",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: decoder",
@@ -4769,6 +4907,7 @@
     "dateAdded": "20251221",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: decoder",
@@ -4829,6 +4968,7 @@
     "dateAdded": "20251223",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: Kaiser",
@@ -4872,6 +5012,7 @@
     "dateAdded": "20251229",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: emergent_layer",
@@ -4915,6 +5056,7 @@
     "dateAdded": "20260113",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: emergent_layer",
@@ -4958,6 +5100,7 @@
     "dateAdded": "20251202",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: Lockleisure",
@@ -5003,6 +5146,7 @@
     "dateAdded": "20251231",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: Zack Attack",
@@ -5078,6 +5222,7 @@
     "dateAdded": "20260105",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: AlmightyOx",
@@ -5137,6 +5282,7 @@
     "dateAdded": "20260107",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: galaxy1249",
@@ -5181,6 +5327,7 @@
     "dateAdded": "20260110",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: hunson",
@@ -5241,6 +5388,7 @@
     "dateAdded": "20260110",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: blake",
@@ -5316,6 +5464,7 @@
     "dateAdded": "20260110",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: DWeb",
@@ -5358,6 +5507,7 @@
     "dateAdded": "20260113",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: NickPicks",
@@ -5409,6 +5559,7 @@
     "dateAdded": "20260118",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: CorrectJeans",
@@ -5452,6 +5603,7 @@
     "dateAdded": "20260111",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: Digs",
@@ -5495,6 +5647,7 @@
     "dateAdded": "20260112",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: RedWanderer",
@@ -5539,6 +5692,7 @@
     "dateAdded": "20251226",
     "startDate": "",
     "endDate": "",
+    "bonusPoint": null,
     "media": [
       {
         "title": "By: f-eq-ma",
