@@ -591,9 +591,9 @@
     "title": "From FNG to ASSAHolic: The ASSA-orted Pot",
     "winnerCount": 1,
     "displayName": "",
-    "description": "Everything you need to start a hobby, develop an addiction, and question your life choices. All for a good cause. ",
+    "description": "Bonus ASSA Neptun cutaway and Robur (XXX / 400)\n\nEverything you need to start a hobby, develop an addiction, and question your life choices. All for a good cause. ",
     "descriptionContinued": "",
-    "potContents": "- Jimy Longs starter set \n- Jimy Longs 0.30, 0.40, .50 tok/bok turners\n- Jimy Longs 0.019 aggressive triple cycloid\n- Covert Instruments fng (2 keys) \n- 7 pin tubular lock (1 key) \n- Nuset 5 pin 30/10 euro (2 keys) \n- Kwikset residential (1 key) \n- Todd lock interior cut euro (no key, as seen on LockNoob's youtube channel) \n- disc detainer pick\n- acrylic disc detainer lock\n- Abus 72/40 with abus keyway (2 keys) \n- ASSA 700 oval in anchor las 802-2, cutaway (1 key) (multiple views pictured)\n- ASSA Neptun Cutaway\r\n- Robur\r\n- Schlage Everest \n- Stickers and chips\n- chain key on a keyring for fidgetting (no lock included)",
+    "potContents": "- Jimy Longs starter set \n- Jimy Longs 0.30, 0.40, .50 tok/bok turners\n- Jimy Longs 0.019 aggressive triple cycloid\n- Covert Instruments fng (2 keys) \n- 7 pin tubular lock (1 key) \n- Nuset 5 pin 30/10 euro (2 keys) \n- Kwikset residential (1 key) \n- Todd lock interior cut euro (no key, as seen on LockNoob's youtube channel) \n- disc detainer pick\n- acrylic disc detainer lock\n- Abus 72/40 with abus keyway (2 keys) \n- ASSA 700 oval in anchor las 802-2, cutaway (1 key) (multiple views pictured)\n- Schlage Everest \n- Stickers and chips\n- chain key on a keyring for fidgetting (no lock included)\n\nBONUS (400 tickets):\n- ASSA Neptun Cutaway\n- Robur SDB lock",
     "category": [],
     "tags": [],
     "keywords": "",
@@ -1140,6 +1140,34 @@
         "fullSizeUrl": "https://live.staticflickr.com/65535/55723296153_a625ee698b_o.jpg"
       }
     ]
+  },
+  {
+    "id": "2027-046",
+    "year": 2027,
+    "potNumber": 0,
+    "title": "Desmo Cutaway",
+    "winnerCount": 1,
+    "displayName": "",
+    "description": "",
+    "descriptionContinued": "",
+    "potContents": "- ASSA Desmo cutaway",
+    "category": [],
+    "tags": [],
+    "keywords": "",
+    "contributedBy": [
+      "Root163"
+    ],
+    "country": [
+      "USA"
+    ],
+    "shippingInfo": "Winner pays international shipping",
+    "splitShipping": "shippingSplit",
+    "splitShippingBoolean": false,
+    "shippingType": "Winner pays Intl. shipping",
+    "shipsToUS": "Yes",
+    "dateAdded": "12/31/26",
+    "startDate": "",
+    "endDate": ""
   },
   {
     "id": "2027-027",
@@ -1767,9 +1795,9 @@
     "title": "Pot of Finland",
     "winnerCount": 1,
     "displayName": "",
-    "description": "Abloy Classic themed mug for your picking beverage of choice. Includes also some non-Abloy Finnish locks as introduction of more obscure side of Finnish locks: AVA furniture lock and Boda PT oval",
+    "description": "Abloy Classic themed mug for your picking beverage of choice. Includes also some non-Abloy Finnish locks as introduction of more obscure side of Finnish locks: AVA furniture lock and Boda PT oval\n\nBonus (1 gram of Finnish candy per ticket): XXX / 10000",
     "descriptionContinued": "",
-    "potContents": "- Abloy Classic mug\n- AVA furniture lock\n- Boda PT oval",
+    "potContents": "- Abloy Classic mug\n- AVA furniture lock\n- Boda PT oval\n\nBONUS (up to 10000 tickets):\n- 1 gram of Finnish candy per ticket",
     "category": [],
     "tags": [],
     "keywords": "",
@@ -2023,6 +2051,90 @@
         "fullSizeUrl": "https://live.staticflickr.com/65535/55737620643_09e3c74d3a_o.jpg"
       }
     ]
+  },
+  {
+    "id": "2027-044",
+    "year": 2027,
+    "potNumber": 0,
+    "title": "This and That",
+    "winnerCount": 1,
+    "displayName": "",
+    "description": "Bonus Abloy group lock box: XXX / 200 tickets",
+    "descriptionContinued": "",
+    "potContents": "- Diebolt 497 safe deposit lock with cutaway\n- VSR 3 Row\n- Bovii Dimple LOTO\n- Zarker A40\n- Mul-T-Lock Interactive (spools)\n- Kaba Aura\n- Tostem DN (7 levers)\n- Camlock 10 pin tubular \n- Kaba 8 (3 row, purple)\n- BKS 88 (no key)\n\nBONUS (200 tickets):\n- Abloy Classic group lock box",
+    "category": [],
+    "tags": [],
+    "keywords": "",
+    "contributedBy": [
+      "Sidepicks"
+    ],
+    "country": [
+      "USA"
+    ],
+    "shippingInfo": "International shipping included",
+    "splitShipping": "shippingSplit",
+    "splitShippingBoolean": false,
+    "shippingType": "Intl. shipping included",
+    "shipsToUS": "Winner pays fees",
+    "dateAdded": "12/31/26",
+    "startDate": "",
+    "endDate": ""
+  },
+  {
+    "id": "2027-045",
+    "year": 2027,
+    "potNumber": 0,
+    "title": "The Ticket Hole",
+    "winnerCount": 1,
+    "displayName": "",
+    "description": "A large gaping hole that can only be filled with tickets.\n\nBonus: A hole full of tickets (XXX / 10000 tickets)",
+    "descriptionContinued": "",
+    "potContents": "- Literally nothing\n\nBONUS (10000 tickets):\n- Maybe still nothing",
+    "category": [],
+    "tags": [],
+    "keywords": "",
+    "contributedBy": [
+      "CorrectJeans"
+    ],
+    "country": [
+      "USA"
+    ],
+    "shippingInfo": "International shipping included",
+    "splitShipping": "shippingSplit",
+    "splitShippingBoolean": false,
+    "shippingType": "Intl. shipping included",
+    "shipsToUS": "Yes",
+    "dateAdded": "12/31/26",
+    "startDate": "",
+    "endDate": ""
+  },
+  {
+    "id": "2027-047",
+    "year": 2027,
+    "potNumber": 0,
+    "title": "Skulls Little Part of Patronage",
+    "winnerCount": 1,
+    "displayName": "",
+    "description": "",
+    "descriptionContinued": "",
+    "potContents": "- 1x LPU all Brass Paclock 90a pro's \n- 2x SFIC cores of winners choosing (blue/purple belt, or purple/brown belt) \n- 2x American lock cores of winners choosing (5 pin or 6 pin cores)",
+    "category": [],
+    "tags": [],
+    "keywords": "",
+    "contributedBy": [
+      "Purpleskull"
+    ],
+    "country": [
+      "USA"
+    ],
+    "shippingInfo": "International shipping included",
+    "splitShipping": "shippingSplit",
+    "splitShippingBoolean": false,
+    "shippingType": "Intl. shipping included",
+    "shipsToUS": "Yes",
+    "dateAdded": "12/31/26",
+    "startDate": "",
+    "endDate": ""
   },
   {
     "id": "2026-052",
