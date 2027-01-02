@@ -186,7 +186,9 @@ export const raflSchema = Joi.array().items(
         'Ships To US': Joi.string().allow(''),
         'Date Added': Joi.string().allow(''),
         'Start Date': Joi.string().allow(''),
-        'End Date': Joi.string().allow('')
+        'End Date': Joi.string().allow(''),
+        'Bonus Point': Joi.number().allow(''),
+        'Bonus Text': Joi.string().allow('')
     }).unknown()
 )
 

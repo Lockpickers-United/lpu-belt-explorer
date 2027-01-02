@@ -31,13 +31,14 @@ const _allClaims = {
     blackBelt: true,
     beltRequestTeam: true
 }
-//const newClaims = {raflAdmin:true, dataAdmin:true, admin: true}
+// const newClaims = {raflAdmin:true, dataAdmin:true, admin: true}
+// const removeClaims = ['raflAdmin']
 
-const newClaims = {classificationTeam: true}
-const removeClaims = []
+const newClaims = {}
+const removeClaims = ['raflAdmin']
 
 const users = [
-    {uid: 'wt4TtneyB1WXpCu6Ucj50MXP93d2', name: 'LostDiver'},
+    {uid: '84dULJFIN4bHIC1LxCiuvBCSqT43', name: 'todd'},
 ]
 
 const _allUsers = [

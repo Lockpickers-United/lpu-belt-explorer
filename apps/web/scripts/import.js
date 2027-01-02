@@ -616,6 +616,8 @@ if (importRaflData) {
             dateAdded: datum['Date Added'],
             startDate: datum['Start Date'],
             endDate: datum['End Date'],
+            bonusPoint: parseInt(datum['Bonus Point']),
+            bonusText: datum['Bonus Text'],
         })).filter(x => x)
 
     // RAFL Media data

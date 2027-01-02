@@ -88,6 +88,12 @@ function RaffleEntry({entry, expanded, onExpand, drawing}) {
         'Winner pays fees': 'US winner pays tariffs & fees'
     }
 
+    const bonusTitle = entry.bonusPoint && entry.bonusText
+        ? entry.bonusPoint <= entry.totalTickets
+            ? <span style={{fontWeight: 500, marginRight: 8}}>Bonus added!</span>
+            : <span style={{fontWeight: 500, marginRight: 8}}>Bonus added at {entry.bonusPoint} tickets:</span>
+        : undefined
+
     return (
         <Accordion expanded={expanded} onChange={handleChange} style={style} ref={ref} slots={{heading: 'div'}}
                    disableGutters>
@@ -215,6 +221,18 @@ function RaffleEntry({entry, expanded, onExpand, drawing}) {
                                 </ReactMarkdown>
                             </Box>
                         }
+
+                        {entry.bonusText && entry.bonusPoint &&
+                            <Box style={{
+                                margin: descriptionMargin,
+                                fontSize: contentsFontSize,
+                                opacity: infoOpacity,
+                                marginBottom: '6px'
+                            }}>
+                                <span>{bonusTitle}</span>
+                                {entry.bonusText}
+                            </Box>
+                        }
                     </div>
 
                     {showFull && !drawing &&
@@ -265,17 +283,20 @@ function RaffleEntry({entry, expanded, onExpand, drawing}) {
                         <div style={{display: 'flex'}}>
                             {entry.country.length > 0 &&
                                 <div style={{marginRight: 10}}>
-                                    <FieldValue name='Country' headerStyle={{marginBottom: 4}} value={
-                                                                                                   entry.country.map((country, index) => {
-                                                                                                       const separator = index < entry.country.length - 1 ? ', ' : ''
-                                                                                                       return (
-                                                                                                           <span
-                                                                                                               key={index}><FilterChip
-                                                                                                               value={country}
-                                                                                                               field='country'
-                                                                                                               mode={'text'}/>{separator}</span>
-                                                                                                       )
-                                                                                                   })}
+                                    <FieldValue
+                                        name='Country'
+                                        headerStyle={{marginBottom: 4}}
+                                        value={
+                                            entry.country.map((country, index) => {
+                                                const separator = index < entry.country.length - 1 ? ', ' : ''
+                                                return (
+                                                    <span
+                                                        key={index}><FilterChip
+                                                        value={country}
+                                                        field='country'
+                                                        mode={'text'}/>{separator}</span>
+                                                )
+                                            })}
                                     />
                                 </div>
                             }
@@ -300,23 +321,41 @@ function RaffleEntry({entry, expanded, onExpand, drawing}) {
                 }
 
                 {entry.potContents &&
-                    <Stack direction='row' spacing={1} sx={{width: '100%', flexWrap: 'wrap', marginTop: '4px'}}>
-                        <FieldValue name='Contents' textStyle={{fontSize: contentsFontSize}} value={
-                                                                                                  <ReactMarkdown
-                                                                                                     rehypePlugins={[[rehypeExternalLinks, {
-                                                                                                         target: '_blank',
-                                                                                                         rel: ['nofollow', 'noopener', 'noreferrer']
-                                                                                                     }]]}>
-                                                                                                     {entry.potContents}
-                                                                                                 </ReactMarkdown>
-                                                                                             }/>
+                    <Stack direction='column' spacing={1} sx={{width: '100%', flexWrap: 'wrap', marginTop: '4px'}}>
+                        <FieldValue name='Contents'
+                                    textStyle={{fontSize: contentsFontSize}}
+                                    value={
+                                        <ReactMarkdown
+                                            rehypePlugins={[[rehypeExternalLinks, {
+                                                target: '_blank',
+                                                rel: ['nofollow', 'noopener', 'noreferrer']
+                                            }]]}>
+                                            {entry.potContents}
+                                        </ReactMarkdown>
+                                    }/>
                     </Stack>
                 }
+
+                {entry.bonusText && entry.bonusPoint &&
+                    <Stack direction='column' spacing={1}
+                           sx={{width: '100%', flexWrap: 'wrap', marginBottom: '8px', fontSize: contentsFontSize}}>
+                        <div style={{fontSize: '0.85rem', marginLeft: '4px', color: '#c07fe0'}}>{bonusTitle}</div>
+                        <ReactMarkdown
+                            rehypePlugins={[[rehypeExternalLinks, {
+                                target: '_blank',
+                                rel: ['nofollow', 'noopener', 'noreferrer']
+                            }]]}>
+                            {`- ${entry.bonusText}`}
+                        </ReactMarkdown>
+                    </Stack>
+                }
+
                 {!!entry.media?.length &&
                     <FieldValue value={
                                     <RaffleImageGallery entry={entry}/>
                                 }/>
                 }
+
                 {!!entry.links?.length &&
                     <FieldValue name='Links' value={
                                                  <Stack direction='row' spacing={1} sx={{flexWrap: 'wrap'}}>
